@@ -261,6 +261,7 @@ function iep_bb_emitir($order, $doc_form = '') {
     $dias = max(1, (int) iep_bb_cfg('dias_vencimento', 3));
     $venc = wp_date('Y-m-d', strtotime('+' . $dias . ' days', current_time('timestamp', true)));
     $valor = round((float) $order->get_total(), 2);
+    if ($valor < 1) return new WP_Error('bb_valor', 'Valor do pedido inválido para boleto.');
     $amb = iep_bb_ambiente();
     $convenio = preg_replace('/\D/', '', iep_bb_cfg('convenio', $amb === 'simulacao' ? '1234567' : ''));
     if (strlen($convenio) !== 7) return new WP_Error('bb_cfg', 'Número do convênio de cobrança (7 dígitos) não configurado.');
