@@ -1,0 +1,185 @@
+{
+ "codigo": "IEP-FC-06",
+ "pasta": "IEP-FC-06_inteligencia_artificial_no_contexto_do_servico_publico",
+ "titulo": "Inteligência Artificial no Contexto do Serviço Público",
+ "area": "Formação de professores",
+ "carga_horaria": 20,
+ "descricao": "Analisar aplicações de IA, testar tarefas de baixo risco e documentar qualidade, supervisão e proteção de dados.\n\nIEP-FC-06 · Formação continuada EaD assíncrona, 20 horas, quatro semanas.\n\nEmenta: Fundamentos e usos de IA; Instruções, fontes e verificação; Dados pessoais, vieses e supervisão; Piloto e avaliação de qualidade.\n\nPúblico: Docentes, coordenação e equipes pedagógicas do Ensino Fundamental da rede municipal paulista. Inclui equipes de apoio, secretaria escolar e gestão das redes públicas.",
+ "plano": "<h3>Inteligência Artificial no Contexto do Serviço Público</h3><p>IEP-FC-06 · 20 horas · EaD exclusivamente assíncrona · 4 semanas sugeridas.</p><h3>Objetivo</h3><p>Analisar aplicações de IA, testar tarefas de baixo risco e documentar qualidade, supervisão e proteção de dados.</p><h3>Público-alvo</h3><p>Docentes, coordenação e equipes pedagógicas do Ensino Fundamental da rede municipal paulista. Inclui equipes de apoio, secretaria escolar e gestão das redes públicas.</p><h3>Pré-requisitos</h3><p>Ensino médio completo para equipes de apoio. Para docentes e coordenação, atuação ou formação na área educacional. Navegação básica em AVA e leitura de textos em português.</p><h3>Ementa</h3><ol><li>Fundamentos e usos de IA</li><li>Instruções, fontes e verificação</li><li>Dados pessoais, vieses e supervisão</li><li>Piloto e avaliação de qualidade</li></ol><h3>Como estudar</h3><p>Cada semana tem duas aulas com videoaula, texto e avaliação de fim de aula, e uma oficina prática com entrega no AVA. As videoaulas usam texto na tela, sem locução, e têm transcrição.</p><h3>Avaliação e certificação</h3><p>Oito avaliações de aula valem 40 pontos (5 cada). Quatro oficinas valem 40 pontos (10 cada). O trabalho final vale 20 pontos. A aprovação exige 70 de 100 pontos. Certificado emitido pelo IEP.</p><p>Rubrica das oficinas: coerência com o objetivo e com o caso (4), qualidade e acessibilidade do procedimento (4), evidência, limite e revisão (2). Rubrica do trabalho final: diagnóstico e objetivos (5), qualidade técnica e aplicabilidade (5), evidências e avaliação (5), acessibilidade, ética e fontes (5).</p><p><small>A aceitação para evolução funcional depende das regras e da validação da rede de vínculo.</small></p>",
+ "req_cargos": "Coordenador(a) pedagógico(a)\nDiretor(a) de escola\nEquipe de apoio escolar\nGestor(a) da rede pública\nOutro profissional da área pedagógica\nProfessor(a)\nSecretário(a) escolar\nVice-diretor(a)",
+ "req_texto": "Curso destinado a: Docentes, coordenação e equipes pedagógicas do Ensino Fundamental da rede municipal paulista. Inclui equipes de apoio, secretaria escolar e gestão das redes públicas. Pré-requisitos: Ensino médio completo para equipes de apoio. Para docentes e coordenação, atuação ou formação na área educacional. Navegação básica em AVA e leitura de textos em português.",
+ "modulos": [
+  {
+   "titulo": "Semana 1 · Fundamentos e usos de IA",
+   "aulas": [
+    {
+     "n": 1,
+     "titulo": "Aula 1 · Fundamentos e usos de IA — Analisar o caso",
+     "conteudo": "<p><strong>Objetivo:</strong> Distinguir classificação, previsão e geração com exemplos públicos.</p><p>A direção quer organizar perguntas recebidas sem expor os contatos das famílias.</p><p>Classificação atribui categorias; previsão estima uma variável; geração produz conteúdos a partir de padrões. Um modelo pode gerar informação plausível e falsa. Comece pela tarefa e avalie se uma regra simples resolve com menor custo e risco.</p><details><summary>Transcrição da videoaula</summary><p>Analisar o caso\nA direção quer organizar perguntas recebidas sem expor os contatos das famílias.</p><p>Fundamentos e usos de IA\nClassificação atribui categorias; previsão estima uma variável; geração produz conteúdos a partir de padrões. Um modelo pode gerar informação plausível e falsa. Comece pela tarefa e avalie se uma regra simples resolve com menor custo e risco.</p><p>Pare e registre\nDescreva o obstáculo de “Fundamentos e usos de IA” no caso, a evidência que sustenta sua análise e uma pergunta a investigar.</p></details><h3>Aplicação</h3><p>Descreva o obstáculo de “Fundamentos e usos de IA” no caso, a evidência que sustenta sua análise e uma pergunta a investigar.</p>",
+     "video": "AVA/videoaulas/aula_01.mp4",
+     "duracao": 97,
+     "quiz": {
+      "enunciado": "Qual aplicação corresponde à classificação?",
+      "opcoes": [
+       "Inventar uma portaria e divulgar seu teor.",
+       "Prever a localização de uma pessoa pelo nome.",
+       "Colocar perguntas fictícias nas categorias transporte, calendário e matrícula."
+      ],
+      "correta": 2
+     }
+    },
+    {
+     "n": 2,
+     "titulo": "Aula 2 · Fundamentos e usos de IA — Aplicar ao planejamento",
+     "conteudo": "<p><strong>Objetivo:</strong> Distinguir classificação, previsão e geração com exemplos públicos.</p><p>A direção quer organizar perguntas recebidas sem expor os contatos das famílias.</p><p>Com 12 perguntas fictícias, teste regras para categorias de transporte, calendário e matrícula. Compare com a saída da IA, marque casos em que o sistema deve se abster e mantenha revisão humana nas dúvidas ambíguas.</p><details><summary>Transcrição da videoaula</summary><p>Aplicar ao planejamento\nA direção quer organizar perguntas recebidas sem expor os contatos das famílias.</p><p>Fundamentos e usos de IA\nCom 12 perguntas fictícias, teste regras para categorias de transporte, calendário e matrícula. Compare com a saída da IA, marque casos em que o sistema deve se abster e mantenha revisão humana nas dúvidas ambíguas.</p><p>Pare e registre\nAdapte o procedimento de “Fundamentos e usos de IA” a uma situação do seu segmento. Indique um critério verificável e como registrá-lo.</p></details><h3>Aplicação</h3><p>Adapte o procedimento de “Fundamentos e usos de IA” a uma situação do seu segmento. Indique um critério verificável e como registrá-lo.</p>",
+     "video": "AVA/videoaulas/aula_02.mp4",
+     "duracao": 98,
+     "quiz": {
+      "enunciado": "Como lidar com uma pergunta ambígua?",
+      "opcoes": [
+       "Encaminhar para revisão humana com indicação de baixa certeza.",
+       "Forçar uma categoria para parecer resolvida.",
+       "Excluir a pergunta sem registrar."
+      ],
+      "correta": 0
+     }
+    }
+   ],
+   "oficina": {
+    "conteudo": "<ol><li>Crie 12 perguntas sintéticas sobre serviços escolares e a classificação esperada para cada uma. Inclua duas ambíguas. Compare uma regra explícita e uma sugestão da IA ou simulação, registrando acertos, erros e encaminhamentos.</li><li>Entregue no AVA: Planilha de casos de teste com gabarito e casos de abstenção.</li><li>Inclua uma adaptação para sua etapa ou função, descreva um limite da proposta e indique o que faria para testá-la.</li></ol><p>Use a situação fictícia do módulo. Prompt: “Com base no caso a seguir, proponha duas formas de distinguir classificação, previsão e geração com exemplos públicos. Separe observação de suposição e indique uma forma de conferir cada proposta.” Confira as saídas com o conteúdo e as fontes. Registre uma sugestão aproveitada, uma corrigida e o motivo. Se não usar ferramenta externa, faça a mesma comparação com dois rascunhos próprios.</p>",
+    "entregar": "Planilha de casos de teste com gabarito e casos de abstenção.",
+    "duracao": 105
+   }
+  },
+  {
+   "titulo": "Semana 2 · Instruções, fontes e verificação",
+   "aulas": [
+    {
+     "n": 3,
+     "titulo": "Aula 3 · Instruções, fontes e verificação — Analisar o caso",
+     "conteudo": "<p><strong>Objetivo:</strong> Escrever instruções verificáveis e testar respostas contra fontes oficiais.</p><p>A secretaria quer rascunhar uma resposta sobre calendário, utilizando apenas um comunicado público fictício.</p><p>Especifique tarefa, contexto, fonte admitida e formato. Exija que a saída indique trechos de apoio e sinalize informações ausentes. Verifique as citações no original. Uma resposta bem escrita pode esconder datas invertidas ou instruções inexistentes.</p><details><summary>Transcrição da videoaula</summary><p>Analisar o caso\nA secretaria quer rascunhar uma resposta sobre calendário, utilizando apenas um comunicado público fictício.</p><p>Instruções, fontes e verificação\nEspecifique tarefa, contexto, fonte admitida e formato. Exija que a saída indique trechos de apoio e sinalize informações ausentes. Verifique as citações no original. Uma resposta bem escrita pode esconder datas invertidas ou instruções inexistentes.</p><p>Pare e registre\nDescreva o obstáculo de “Instruções, fontes e verificação” no caso, a evidência que sustenta sua análise e uma pergunta a investigar.</p></details><h3>Aplicação</h3><p>Descreva o obstáculo de “Instruções, fontes e verificação” no caso, a evidência que sustenta sua análise e uma pergunta a investigar.</p>",
+     "video": "AVA/videoaulas/aula_03.mp4",
+     "duracao": 97,
+     "quiz": {
+      "enunciado": "Qual resposta atende ao comunicado?",
+      "opcoes": [
+       "Diz que a retirada ocorre em 16 de maio.",
+       "Informa período e horário e diz que a data de retirada ainda será informada.",
+       "Cria um endereço de retirada não informado."
+      ],
+      "correta": 1
+     }
+    },
+    {
+     "n": 4,
+     "titulo": "Aula 4 · Instruções, fontes e verificação — Aplicar ao planejamento",
+     "conteudo": "<p><strong>Objetivo:</strong> Escrever instruções verificáveis e testar respostas contra fontes oficiais.</p><p>A secretaria quer rascunhar uma resposta sobre calendário, utilizando apenas um comunicado público fictício.</p><p>Dê um comunicado fictício: “Solicitações de material de 12 a 16 de maio, das 9h às 16h. Retirada em data posterior.” Peça resposta de três frases com fonte e campos ausentes. Confira se o modelo inventou a data de retirada.</p><details><summary>Transcrição da videoaula</summary><p>Aplicar ao planejamento\nA secretaria quer rascunhar uma resposta sobre calendário, utilizando apenas um comunicado público fictício.</p><p>Instruções, fontes e verificação\nDê um comunicado fictício: “Solicitações de material de 12 a 16 de maio, das 9h às 16h. Retirada em data posterior.” Peça resposta de três frases com fonte e campos ausentes. Confira se o modelo inventou a data de retirada.</p><p>Pare e registre\nAdapte o procedimento de “Instruções, fontes e verificação” a uma situação do seu segmento. Indique um critério verificável e como registrá-lo.</p></details><h3>Aplicação</h3><p>Adapte o procedimento de “Instruções, fontes e verificação” a uma situação do seu segmento. Indique um critério verificável e como registrá-lo.</p>",
+     "video": "AVA/videoaulas/aula_04.mp4",
+     "duracao": 98,
+     "quiz": {
+      "enunciado": "Qual instrução favorece a conferência?",
+      "opcoes": [
+       "Responda com convicção mesmo sem a fonte.",
+       "Acrescente detalhes plausíveis para parecer completo.",
+       "Cite o trecho usado e marque o que a fonte não informa."
+      ],
+      "correta": 2
+     }
+    }
+   ],
+   "oficina": {
+    "conteudo": "<ol><li>Expanda o comunicado fictício com diferentes datas e campos ausentes. Escreva uma instrução para produzir FAQ e crie uma resposta com data inventada. Mostre a frase-fonte que permite rejeitar ou corrigir o erro.</li><li>Entregue no AVA: Ficha de verificação que liga cada resposta a um trecho da fonte.</li><li>Inclua uma adaptação para sua etapa ou função, descreva um limite da proposta e indique o que faria para testá-la.</li></ol><p>Use a situação fictícia do módulo. Prompt: “Com base no caso a seguir, proponha duas formas de escrever instruções verificáveis e testar respostas contra fontes oficiais. Separe observação de suposição e indique uma forma de conferir cada proposta.” Confira as saídas com o conteúdo e as fontes. Registre uma sugestão aproveitada, uma corrigida e o motivo. Se não usar ferramenta externa, faça a mesma comparação com dois rascunhos próprios.</p>",
+    "entregar": "Ficha de verificação que liga cada resposta a um trecho da fonte.",
+    "duracao": 105
+   }
+  },
+  {
+   "titulo": "Semana 3 · Dados pessoais, vieses e supervisão",
+   "aulas": [
+    {
+     "n": 5,
+     "titulo": "Aula 5 · Dados pessoais, vieses e supervisão — Analisar o caso",
+     "conteudo": "<p><strong>Objetivo:</strong> Distinguir operações permitidas para o exercício e propor controles.</p><p>Uma equipe pensa em usar uma ferramenta externa para resumir relatórios sobre estudantes.</p><p>A finalidade, necessidade, segurança e responsabilização orientam o tratamento de dados. Nomes, identificadores e relatos que permitam reidentificação precisam de proteção. Dados sobre saúde e origem racial têm regime de dados sensíveis. Em exercícios, use dados sintéticos sem correspondência com pessoas reais.</p><details><summary>Transcrição da videoaula</summary><p>Analisar o caso\nUma equipe pensa em usar uma ferramenta externa para resumir relatórios sobre estudantes.</p><p>Dados pessoais, vieses e supervisão\nA finalidade, necessidade, segurança e responsabilização orientam o tratamento de dados. Nomes, identificadores e relatos que permitam reidentificação precisam de proteção. Dados sobre saúde e origem racial têm regime de dados sensíveis. Em</p><p>Dados pessoais, vieses e supervisão\nexercícios, use dados sintéticos sem correspondência com pessoas reais.</p><p>Pare e registre\nDescreva o obstáculo de “Dados pessoais, vieses e supervisão” no caso, a evidência que sustenta sua análise e uma pergunta a investigar.</p></details><h3>Aplicação</h3><p>Descreva o obstáculo de “Dados pessoais, vieses e supervisão” no caso, a evidência que sustenta sua análise e uma pergunta a investigar.</p>",
+     "video": "AVA/videoaulas/aula_05.mp4",
+     "duracao": 97,
+     "quiz": {
+      "enunciado": "Que insumo deve ser usado no exercício?",
+      "opcoes": [
+       "Casos sintéticos sem relação com estudantes identificáveis.",
+       "Laudos com nomes removidos e turma e datas mantidas.",
+       "Capturas de tela de prontuários com iniciais visíveis."
+      ],
+      "correta": 0
+     }
+    },
+    {
+     "n": 6,
+     "titulo": "Aula 6 · Dados pessoais, vieses e supervisão — Aplicar ao planejamento",
+     "conteudo": "<p><strong>Objetivo:</strong> Distinguir operações permitidas para o exercício e propor controles.</p><p>Uma equipe pensa em usar uma ferramenta externa para resumir relatórios sobre estudantes.</p><p>Para treinar a escrita, crie três casos fictícios e monte um checklist: ausência de identificadores, linguagem respeitosa, preservação do sentido, revisão humana e registro do responsável. Avalie se recomendações variam indevidamente entre casos equivalentes.</p><details><summary>Transcrição da videoaula</summary><p>Aplicar ao planejamento\nUma equipe pensa em usar uma ferramenta externa para resumir relatórios sobre estudantes.</p><p>Dados pessoais, vieses e supervisão\nPara treinar a escrita, crie três casos fictícios e monte um checklist: ausência de identificadores, linguagem respeitosa, preservação do sentido, revisão humana e registro do responsável. Avalie se recomendações variam indevidamente entre casos</p><p>Dados pessoais, vieses e supervisão\nequivalentes.</p><p>Pare e registre\nAdapte o procedimento de “Dados pessoais, vieses e supervisão” a uma situação do seu segmento. Indique um critério verificável e como registrá-lo.</p></details><h3>Aplicação</h3><p>Adapte o procedimento de “Dados pessoais, vieses e supervisão” a uma situação do seu segmento. Indique um critério verificável e como registrá-lo.</p>",
+     "video": "AVA/videoaulas/aula_06.mp4",
+     "duracao": 98,
+     "quiz": {
+      "enunciado": "Como identificar possível viés em um teste?",
+      "opcoes": [
+       "Ler somente o caso que funciona melhor.",
+       "Comparar respostas a casos equivalentes variando um atributo irrelevante.",
+       "Medir apenas a rapidez da geração."
+      ],
+      "correta": 1
+     }
+    }
+   ],
+   "oficina": {
+    "conteudo": "<ol><li>Crie quatro pares de situações sintéticas equivalentes e altere um atributo irrelevante ao serviço. Compare recomendações, justificativas e critérios. Classifique um caso de dado desnecessário e descreva como eliminá-lo do fluxo.</li><li>Entregue no AVA: Tabela de teste de viés e lista de dados permitidos no piloto.</li><li>Inclua uma adaptação para sua etapa ou função, descreva um limite da proposta e indique o que faria para testá-la.</li></ol><p>Use a situação fictícia do módulo. Prompt: “Com base no caso a seguir, proponha duas formas de distinguir operações permitidas para o exercício e propor controles. Separe observação de suposição e indique uma forma de conferir cada proposta.” Confira as saídas com o conteúdo e as fontes. Registre uma sugestão aproveitada, uma corrigida e o motivo. Se não usar ferramenta externa, faça a mesma comparação com dois rascunhos próprios.</p>",
+    "entregar": "Tabela de teste de viés e lista de dados permitidos no piloto.",
+    "duracao": 105
+   }
+  },
+  {
+   "titulo": "Semana 4 · Piloto e avaliação de qualidade",
+   "aulas": [
+    {
+     "n": 7,
+     "titulo": "Aula 7 · Piloto e avaliação de qualidade — Analisar o caso",
+     "conteudo": "<p><strong>Objetivo:</strong> Preparar critérios de aceite, registro e parada para uso de baixo risco.</p><p>O município quer testar rascunhos de mensagens internas sobre manutenção.</p><p>Um piloto precisa de escopo limitado, revisão sistemática, mecanismo para sinalizar erros e critério de encerramento. Meça qualidade factual e tempo total incluindo revisão, e defina o responsável por aprovar. Evite delegar decisões sobre direitos a um rascunho de IA.</p><details><summary>Transcrição da videoaula</summary><p>Analisar o caso\nO município quer testar rascunhos de mensagens internas sobre manutenção.</p><p>Piloto e avaliação de qualidade\nUm piloto precisa de escopo limitado, revisão sistemática, mecanismo para sinalizar erros e critério de encerramento. Meça qualidade factual e tempo total incluindo revisão, e defina o responsável por aprovar. Evite delegar decisões sobre direitos a</p><p>Piloto e avaliação de qualidade\num rascunho de IA.</p><p>Pare e registre\nDescreva o obstáculo de “Piloto e avaliação de qualidade” no caso, a evidência que sustenta sua análise e uma pergunta a investigar.</p></details><h3>Aplicação</h3><p>Descreva o obstáculo de “Piloto e avaliação de qualidade” no caso, a evidência que sustenta sua análise e uma pergunta a investigar.</p>",
+     "video": "AVA/videoaulas/aula_07.mp4",
+     "duracao": 97,
+     "quiz": {
+      "enunciado": "Qual indicador mede ganho real?",
+      "opcoes": [
+       "Tempo até aparecer o primeiro texto, ignorando correção.",
+       "Número de palavras geradas por minuto.",
+       "Tempo da tarefa com revisão e proporção de rascunhos factual e operacionalmente corretos."
+      ],
+      "correta": 2
+     }
+    },
+    {
+     "n": 8,
+     "titulo": "Aula 8 · Piloto e avaliação de qualidade — Aplicar ao planejamento",
+     "conteudo": "<p><strong>Objetivo:</strong> Preparar critérios de aceite, registro e parada para uso de baixo risco.</p><p>O município quer testar rascunhos de mensagens internas sobre manutenção.</p><p>Teste dez solicitações fictícias e registre correto, corrigido ou rejeitado. Aceite o processo somente com revisão de 100% das mensagens e nenhum erro crítico publicado. Pare se surgirem dados indevidos ou se a revisão custar mais tempo que o fluxo anterior.</p><details><summary>Transcrição da videoaula</summary><p>Aplicar ao planejamento\nO município quer testar rascunhos de mensagens internas sobre manutenção.</p><p>Piloto e avaliação de qualidade\nTeste dez solicitações fictícias e registre correto, corrigido ou rejeitado. Aceite o processo somente com revisão de 100% das mensagens e nenhum erro crítico publicado. Pare se surgirem dados indevidos ou se a revisão custar mais tempo que o fluxo</p><p>Piloto e avaliação de qualidade\nanterior.</p><p>Pare e registre\nAdapte o procedimento de “Piloto e avaliação de qualidade” a uma situação do seu segmento. Indique um critério verificável e como registrá-lo.</p></details><h3>Aplicação</h3><p>Adapte o procedimento de “Piloto e avaliação de qualidade” a uma situação do seu segmento. Indique um critério verificável e como registrá-lo.</p>",
+     "video": "AVA/videoaulas/aula_08.mp4",
+     "duracao": 98,
+     "quiz": {
+      "enunciado": "Qual condição justifica interromper o piloto?",
+      "opcoes": [
+       "Aparecimento de dados indevidos ou erro crítico que contorne o fluxo de revisão.",
+       "Receber uma sugestão de estilo da equipe.",
+       "Obter respostas com menos palavras."
+      ],
+      "correta": 0
+     }
+    }
+   ],
+   "oficina": {
+    "conteudo": "<ol><li>Crie dez casos simulados de manutenção. Defina o que conta como erro crítico e monte uma trilha de triagem e aprovação. Compare a duração do fluxo manual com o tempo de geração e conferência, e aplique uma regra de parada.</li><li>Entregue no AVA: Quadro de aceite com responsável, métricas e critérios de interrupção.</li><li>Inclua uma adaptação para sua etapa ou função, descreva um limite da proposta e indique o que faria para testá-la.</li></ol><p>Use a situação fictícia do módulo. Prompt: “Com base no caso a seguir, proponha duas formas de preparar critérios de aceite, registro e parada para uso de baixo risco. Separe observação de suposição e indique uma forma de conferir cada proposta.” Confira as saídas com o conteúdo e as fontes. Registre uma sugestão aproveitada, uma corrigida e o motivo. Se não usar ferramenta externa, faça a mesma comparação com dois rascunhos próprios.</p>",
+    "entregar": "Quadro de aceite com responsável, métricas e critérios de interrupção.",
+    "duracao": 105
+   }
+  }
+ ],
+ "final": {
+  "conteudo": "<p>Ficha de piloto de IA no serviço público escolar com problema, dados permitidos, teste, métricas, revisão humana e condição de parada.</p><ol><li>Defina escopo limitado, fonte autorizada e dados sintéticos.</li><li>Descreva instrução, cinco entradas de teste, respostas de referência e falhas observadas.</li><li>Inclua métricas, supervisão, responsável pela aprovação, limites e critério de parada.</li></ol><p>Prazo e área de entrega definidos na turma do AVA. Use a rubrica da apostila.</p>",
+  "entregar": "Ficha de piloto de IA no serviço público escolar com problema, dados permitidos, teste, métricas, revisão humana e condição de parada."
+ }
+}

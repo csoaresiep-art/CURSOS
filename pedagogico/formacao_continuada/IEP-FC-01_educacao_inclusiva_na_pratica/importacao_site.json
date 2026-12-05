@@ -1,0 +1,185 @@
+{
+ "codigo": "IEP-FC-01",
+ "pasta": "IEP-FC-01_educacao_inclusiva_na_pratica",
+ "titulo": "Educação Inclusiva na Prática",
+ "area": "Formação de professores",
+ "carga_horaria": 30,
+ "descricao": "Planejar aulas acessíveis, articular apoios e acompanhar a participação e a aprendizagem no Ensino Fundamental.\n\nIEP-FC-01 · Formação continuada EaD assíncrona, 30 horas, quatro semanas.\n\nEmenta: Barreiras à participação; DUA e desenho de materiais; AEE, colaboração e acompanhamento; Avaliação acessível.\n\nPúblico: Docentes, coordenação e equipes pedagógicas do Ensino Fundamental da rede municipal paulista.",
+ "plano": "<h3>Educação Inclusiva na Prática</h3><p>IEP-FC-01 · 30 horas · EaD exclusivamente assíncrona · 4 semanas sugeridas.</p><h3>Objetivo</h3><p>Planejar aulas acessíveis, articular apoios e acompanhar a participação e a aprendizagem no Ensino Fundamental.</p><h3>Público-alvo</h3><p>Docentes, coordenação e equipes pedagógicas do Ensino Fundamental da rede municipal paulista.</p><h3>Pré-requisitos</h3><p>Ensino médio completo para equipes de apoio. Para docentes e coordenação, atuação ou formação na área educacional. Navegação básica em AVA e leitura de textos em português.</p><h3>Ementa</h3><ol><li>Barreiras à participação</li><li>DUA e desenho de materiais</li><li>AEE, colaboração e acompanhamento</li><li>Avaliação acessível</li></ol><h3>Como estudar</h3><p>Cada semana tem duas aulas com videoaula, texto e avaliação de fim de aula, e uma oficina prática com entrega no AVA. As videoaulas usam texto na tela, sem locução, e têm transcrição.</p><h3>Avaliação e certificação</h3><p>Oito avaliações de aula valem 40 pontos (5 cada). Quatro oficinas valem 40 pontos (10 cada). O trabalho final vale 20 pontos. A aprovação exige 70 de 100 pontos. Certificado emitido pelo IEP.</p><p>Rubrica das oficinas: coerência com o objetivo e com o caso (4), qualidade e acessibilidade do procedimento (4), evidência, limite e revisão (2). Rubrica do trabalho final: diagnóstico e objetivos (5), qualidade técnica e aplicabilidade (5), evidências e avaliação (5), acessibilidade, ética e fontes (5).</p><p><small>A aceitação para evolução funcional depende das regras e da validação da rede de vínculo.</small></p>",
+ "req_cargos": "Coordenador(a) pedagógico(a)\nDiretor(a) de escola\nOutro profissional da área pedagógica\nProfessor(a)\nVice-diretor(a)",
+ "req_texto": "Curso destinado a: Docentes, coordenação e equipes pedagógicas do Ensino Fundamental da rede municipal paulista. Pré-requisitos: Ensino médio completo para equipes de apoio. Para docentes e coordenação, atuação ou formação na área educacional. Navegação básica em AVA e leitura de textos em português.",
+ "modulos": [
+  {
+   "titulo": "Semana 1 · Barreiras à participação",
+   "aulas": [
+    {
+     "n": 1,
+     "titulo": "Aula 1 · Barreiras à participação — Analisar o caso",
+     "conteudo": "<p><strong>Objetivo:</strong> Identificar uma barreira observável e propor uma mudança de contexto.</p><p>Uma turma de 4º ano recebe instruções extensas apenas oralmente. Alguns estudantes iniciam a atividade somente depois de observar os colegas.</p><p>A inclusão começa pela análise da interação entre a atividade, os recursos, o ambiente e o estudante. Registre o que foi solicitado, em que condição a dificuldade ocorreu e que apoio mudou a resposta. Separe observação de interpretação: “iniciou após consultar exemplos” descreve evidência; “não se interessa” é uma atribuição.</p><details><summary>Transcrição da videoaula</summary><p>Analisar o caso\nUma turma de 4º ano recebe instruções extensas apenas oralmente. Alguns estudantes iniciam a atividade somente depois de observar os colegas.</p><p>Barreiras à participação\nA inclusão começa pela análise da interação entre a atividade, os recursos, o ambiente e o estudante. Registre o que foi solicitado, em que condição a dificuldade ocorreu e que apoio mudou a resposta. Separe observação de interpretação: “iniciou após</p><p>Barreiras à participação\nconsultar exemplos” descreve evidência; “não se interessa” é uma atribuição.</p><p>Pare e registre\nDescreva o obstáculo de “Barreiras à participação” no caso, a evidência que sustenta sua análise e uma pergunta a investigar.</p></details><h3>Aplicação</h3><p>Descreva o obstáculo de “Barreiras à participação” no caso, a evidência que sustenta sua análise e uma pergunta a investigar.</p>",
+     "video": "AVA/videoaulas/aula_01.mp4",
+     "duracao": 97,
+     "quiz": {
+      "enunciado": "Que evidência permite localizar a barreira nas instruções?",
+      "opcoes": [
+       "Os estudantes começam quando recebem um modelo e passos visíveis.",
+       "O diagnóstico explica sozinho todos os atrasos.",
+       "A atividade deve ser retirada para toda a turma."
+      ],
+      "correta": 0
+     }
+    },
+    {
+     "n": 2,
+     "titulo": "Aula 2 · Barreiras à participação — Aplicar ao planejamento",
+     "conteudo": "<p><strong>Objetivo:</strong> Identificar uma barreira observável e propor uma mudança de contexto.</p><p>Uma turma de 4º ano recebe instruções extensas apenas oralmente. Alguns estudantes iniciam a atividade somente depois de observar os colegas.</p><p>Organize a atividade em três passos com exemplo pronto e instrução escrita simples. Acompanhe quem começa com autonomia após cinco minutos, sem chamar estudantes pelo diagnóstico. Compare com uma nova tarefa de dificuldade semelhante.</p><details><summary>Transcrição da videoaula</summary><p>Aplicar ao planejamento\nUma turma de 4º ano recebe instruções extensas apenas oralmente. Alguns estudantes iniciam a atividade somente depois de observar os colegas.</p><p>Barreiras à participação\nOrganize a atividade em três passos com exemplo pronto e instrução escrita simples. Acompanhe quem começa com autonomia após cinco minutos, sem chamar estudantes pelo diagnóstico. Compare com uma nova tarefa de dificuldade semelhante.</p><p>Pare e registre\nAdapte o procedimento de “Barreiras à participação” a uma situação do seu segmento. Indique um critério verificável e como registrá-lo.</p></details><h3>Aplicação</h3><p>Adapte o procedimento de “Barreiras à participação” a uma situação do seu segmento. Indique um critério verificável e como registrá-lo.</p>",
+     "video": "AVA/videoaulas/aula_02.mp4",
+     "duracao": 98,
+     "quiz": {
+      "enunciado": "Como comparar participação antes e depois do ajuste?",
+      "opcoes": [
+       "Perguntar só quem gostou da nova atividade.",
+       "Usar tarefas comparáveis e registrar quantos começaram e que apoios usaram.",
+       "Avaliar apenas a quantidade de páginas preenchidas."
+      ],
+      "correta": 1
+     }
+    }
+   ],
+   "oficina": {
+    "conteudo": "<ol><li>Mapeie instruções, tempo, modalidade de resposta e ambiente. Faça duas observações simuladas com e sem os passos visíveis. Registre quantos de 24 estudantes iniciam em até cinco minutos. Explique que outros fatores poderiam ter contribuído para a mudança.</li><li>Entregue no AVA: Tabela de barreiras com quatro colunas: atividade, obstáculo, apoio e evidência.</li><li>Inclua uma adaptação para sua etapa ou função, descreva um limite da proposta e indique o que faria para testá-la.</li></ol><p>Use a situação fictícia do módulo. Prompt: “Com base no caso a seguir, proponha duas formas de identificar uma barreira observável e propor uma mudança de contexto. Separe observação de suposição e indique uma forma de conferir cada proposta.” Confira as saídas com o conteúdo e as fontes. Registre uma sugestão aproveitada, uma corrigida e o motivo. Se não usar ferramenta externa, faça a mesma comparação com dois rascunhos próprios.</p>",
+    "entregar": "Tabela de barreiras com quatro colunas: atividade, obstáculo, apoio e evidência.",
+    "duracao": 255
+   }
+  },
+  {
+   "titulo": "Semana 2 · DUA e desenho de materiais",
+   "aulas": [
+    {
+     "n": 3,
+     "titulo": "Aula 3 · DUA e desenho de materiais — Analisar o caso",
+     "conteudo": "<p><strong>Objetivo:</strong> Criar alternativas de acesso e expressão preservando o objetivo.</p><p>No 7º ano, a turma precisa explicar relações em uma cadeia alimentar a partir de uma figura sem descrição.</p><p>O Desenho Universal para a Aprendizagem prevê meios de engajamento, representação e ação ou expressão. Se o objetivo é explicar a transferência de energia, uma legenda estruturada e uma explicação oral podem reduzir barreiras sem alterar o conceito avaliado. A modalidade de resposta pode ser obrigatória quando ela própria é parte da habilidade.</p><details><summary>Transcrição da videoaula</summary><p>Analisar o caso\nNo 7º ano, a turma precisa explicar relações em uma cadeia alimentar a partir de uma figura sem descrição.</p><p>DUA e desenho de materiais\nO Desenho Universal para a Aprendizagem prevê meios de engajamento, representação e ação ou expressão. Se o objetivo é explicar a transferência de energia, uma legenda estruturada e uma explicação oral podem reduzir barreiras sem alterar o conceito</p><p>DUA e desenho de materiais\navaliado. A modalidade de resposta pode ser obrigatória quando ela própria é parte da habilidade.</p><p>Pare e registre\nDescreva o obstáculo de “DUA e desenho de materiais” no caso, a evidência que sustenta sua análise e uma pergunta a investigar.</p></details><h3>Aplicação</h3><p>Descreva o obstáculo de “DUA e desenho de materiais” no caso, a evidência que sustenta sua análise e uma pergunta a investigar.</p>",
+     "video": "AVA/videoaulas/aula_03.mp4",
+     "duracao": 97,
+     "quiz": {
+      "enunciado": "Qual alternativa mantém o objetivo conceitual?",
+      "opcoes": [
+       "Avaliar somente a beleza do desenho.",
+       "Eliminar a necessidade de justificar a relação.",
+       "Permitir explicação oral ou escrita com o mesmo critério sobre as relações de energia."
+      ],
+      "correta": 2
+     }
+    },
+    {
+     "n": 4,
+     "titulo": "Aula 4 · DUA e desenho de materiais — Aplicar ao planejamento",
+     "conteudo": "<p><strong>Objetivo:</strong> Criar alternativas de acesso e expressão preservando o objetivo.</p><p>No 7º ano, a turma precisa explicar relações em uma cadeia alimentar a partir de uma figura sem descrição.</p><p>Apresente uma versão textual das setas, cartões táteis ou um diagrama com contraste. Combine o mesmo critério para todas as entregas: relações corretas e justificativa das transferências. Oriente o estudante a escolher o suporte que funciona melhor para ele.</p><details><summary>Transcrição da videoaula</summary><p>Aplicar ao planejamento\nNo 7º ano, a turma precisa explicar relações em uma cadeia alimentar a partir de uma figura sem descrição.</p><p>DUA e desenho de materiais\nApresente uma versão textual das setas, cartões táteis ou um diagrama com contraste. Combine o mesmo critério para todas as entregas: relações corretas e justificativa das transferências. Oriente o estudante a escolher o suporte que funciona melhor</p><p>DUA e desenho de materiais\npara ele.</p><p>Pare e registre\nAdapte o procedimento de “DUA e desenho de materiais” a uma situação do seu segmento. Indique um critério verificável e como registrá-lo.</p></details><h3>Aplicação</h3><p>Adapte o procedimento de “DUA e desenho de materiais” a uma situação do seu segmento. Indique um critério verificável e como registrá-lo.</p>",
+     "video": "AVA/videoaulas/aula_04.mp4",
+     "duracao": 98,
+     "quiz": {
+      "enunciado": "Como tornar o diagrama mais acessível?",
+      "opcoes": [
+       "Indicar por texto a direção e o sentido de cada ligação.",
+       "Distinguir os organismos exclusivamente por cores.",
+       "Substituir as setas por enfeites sem legenda."
+      ],
+      "correta": 0
+     }
+    }
+   ],
+   "oficina": {
+    "conteudo": "<ol><li>Desenhe duas versões do material sobre cadeia alimentar: uma legenda que possa ser lida em voz alta e um diagrama de alto contraste. Peça que um colega ou um colega simulado descreva o sentido das setas com cada versão. Analise se as duas versões exigem a mesma explicação.</li><li>Entregue no AVA: Material acessível e rubrica com dois descritores sobre transferência de energia.</li><li>Inclua uma adaptação para sua etapa ou função, descreva um limite da proposta e indique o que faria para testá-la.</li></ol><p>Use a situação fictícia do módulo. Prompt: “Com base no caso a seguir, proponha duas formas de criar alternativas de acesso e expressão preservando o objetivo. Separe observação de suposição e indique uma forma de conferir cada proposta.” Confira as saídas com o conteúdo e as fontes. Registre uma sugestão aproveitada, uma corrigida e o motivo. Se não usar ferramenta externa, faça a mesma comparação com dois rascunhos próprios.</p>",
+    "entregar": "Material acessível e rubrica com dois descritores sobre transferência de energia.",
+    "duracao": 255
+   }
+  },
+  {
+   "titulo": "Semana 3 · AEE, colaboração e acompanhamento",
+   "aulas": [
+    {
+     "n": 5,
+     "titulo": "Aula 5 · AEE, colaboração e acompanhamento — Analisar o caso",
+     "conteudo": "<p><strong>Objetivo:</strong> Definir responsabilidades e critérios de revisão dos apoios.</p><p>Uma professora e o AEE precisam alinhar os apoios para um estudante que passa a usar um recurso de comunicação alternativa.</p><p>O atendimento educacional especializado organiza recursos e estratégias de acessibilidade em articulação com o trabalho da classe comum. No planejamento compartilhado, o regente define objetivos da turma e o profissional do AEE colabora na seleção e no uso dos apoios. Registre preferências do estudante e contribuições familiares pelo fluxo da escola.</p><details><summary>Transcrição da videoaula</summary><p>Analisar o caso\nUma professora e o AEE precisam alinhar os apoios para um estudante que passa a usar um recurso de comunicação alternativa.</p><p>AEE, colaboração e acompanhamento\nO atendimento educacional especializado organiza recursos e estratégias de acessibilidade em articulação com o trabalho da classe comum. No planejamento compartilhado, o regente define objetivos da turma e o profissional do AEE colabora na seleção e</p><p>AEE, colaboração e acompanhamento\nno uso dos apoios. Registre preferências do estudante e contribuições familiares pelo fluxo da escola.</p><p>Pare e registre\nDescreva o obstáculo de “AEE, colaboração e acompanhamento” no caso, a evidência que sustenta sua análise e uma pergunta a investigar.</p></details><h3>Aplicação</h3><p>Descreva o obstáculo de “AEE, colaboração e acompanhamento” no caso, a evidência que sustenta sua análise e uma pergunta a investigar.</p>",
+     "video": "AVA/videoaulas/aula_05.mp4",
+     "duracao": 97,
+     "quiz": {
+      "enunciado": "Como regência e AEE podem atuar em conjunto?",
+      "opcoes": [
+       "Delegar ao AEE o ensino de todo o currículo.",
+       "Planejar a participação na mesma aprendizagem e combinar como o recurso será utilizado.",
+       "Usar o recurso apenas fora da sala comum."
+      ],
+      "correta": 1
+     }
+    },
+    {
+     "n": 6,
+     "titulo": "Aula 6 · AEE, colaboração e acompanhamento — Aplicar ao planejamento",
+     "conteudo": "<p><strong>Objetivo:</strong> Definir responsabilidades e critérios de revisão dos apoios.</p><p>Uma professora e o AEE precisam alinhar os apoios para um estudante que passa a usar um recurso de comunicação alternativa.</p><p>Prepare um quadro com objetivo, recurso, responsável, contexto de uso e evidência. Exemplo: durante a discussão de Ciências, a turma argumenta com base em observação. O estudante seleciona símbolos para formular uma hipótese. Revise o recurso ao observar se ele permite acrescentar informação própria.</p><details><summary>Transcrição da videoaula</summary><p>Aplicar ao planejamento\nUma professora e o AEE precisam alinhar os apoios para um estudante que passa a usar um recurso de comunicação alternativa.</p><p>AEE, colaboração e acompanhamento\nPrepare um quadro com objetivo, recurso, responsável, contexto de uso e evidência. Exemplo: durante a discussão de Ciências, a turma argumenta com base em observação. O estudante seleciona símbolos para formular uma hipótese. Revise o recurso ao</p><p>AEE, colaboração e acompanhamento\nobservar se ele permite acrescentar informação própria.</p><p>Pare e registre\nAdapte o procedimento de “AEE, colaboração e acompanhamento” a uma situação do seu segmento. Indique um critério verificável e como registrá-lo.</p></details><h3>Aplicação</h3><p>Adapte o procedimento de “AEE, colaboração e acompanhamento” a uma situação do seu segmento. Indique um critério verificável e como registrá-lo.</p>",
+     "video": "AVA/videoaulas/aula_06.mp4",
+     "duracao": 98,
+     "quiz": {
+      "enunciado": "Que indicador mostra se a comunicação está funcionando?",
+      "opcoes": [
+       "O recurso está guardado na sala do AEE.",
+       "A equipe comprou a versão mais recente do material.",
+       "O estudante faz contribuições próprias com o recurso em diferentes momentos."
+      ],
+      "correta": 2
+     }
+    }
+   ],
+   "oficina": {
+    "conteudo": "<ol><li>Monte a pauta de uma conversa entre regência, AEE e gestão. Defina dois contextos de uso da comunicação alternativa e registre o que cada profissional verifica. Inclua uma pergunta ao estudante sobre a preferência de apoio.</li><li>Entregue no AVA: Plano de articulação com responsabilidades e data de revisão.</li><li>Inclua uma adaptação para sua etapa ou função, descreva um limite da proposta e indique o que faria para testá-la.</li></ol><p>Use a situação fictícia do módulo. Prompt: “Com base no caso a seguir, proponha duas formas de definir responsabilidades e critérios de revisão dos apoios. Separe observação de suposição e indique uma forma de conferir cada proposta.” Confira as saídas com o conteúdo e as fontes. Registre uma sugestão aproveitada, uma corrigida e o motivo. Se não usar ferramenta externa, faça a mesma comparação com dois rascunhos próprios.</p>",
+    "entregar": "Plano de articulação com responsabilidades e data de revisão.",
+    "duracao": 255
+   }
+  },
+  {
+   "titulo": "Semana 4 · Avaliação acessível",
+   "aulas": [
+    {
+     "n": 7,
+     "titulo": "Aula 7 · Avaliação acessível — Analisar o caso",
+     "conteudo": "<p><strong>Objetivo:</strong> Produzir critérios comuns e apoios apropriados à habilidade avaliada.</p><p>Uma prova de problemas matemáticos com enunciados longos dificulta observar a estratégia de cálculo do 5º ano.</p><p>Defina o objeto de avaliação antes de editar o item. Se o objetivo é raciocínio multiplicativo, leia o enunciado quando previsto ou ofereça uma versão clara, preservando os dados necessários e a exigência de escolher a operação. Registre qual apoio foi utilizado para interpretar a evidência.</p><details><summary>Transcrição da videoaula</summary><p>Analisar o caso\nUma prova de problemas matemáticos com enunciados longos dificulta observar a estratégia de cálculo do 5º ano.</p><p>Avaliação acessível\nDefina o objeto de avaliação antes de editar o item. Se o objetivo é raciocínio multiplicativo, leia o enunciado quando previsto ou ofereça uma versão clara, preservando os dados necessários e a exigência de escolher a operação. Registre qual apoio</p><p>Avaliação acessível\nfoi utilizado para interpretar a evidência.</p><p>Pare e registre\nDescreva o obstáculo de “Avaliação acessível” no caso, a evidência que sustenta sua análise e uma pergunta a investigar.</p></details><h3>Aplicação</h3><p>Descreva o obstáculo de “Avaliação acessível” no caso, a evidência que sustenta sua análise e uma pergunta a investigar.</p>",
+     "video": "AVA/videoaulas/aula_07.mp4",
+     "duracao": 97,
+     "quiz": {
+      "enunciado": "Qual ajuste preserva o raciocínio multiplicativo?",
+      "opcoes": [
+       "Oferecer leitura acessível do enunciado e manter a escolha da operação.",
+       "Informar ao estudante qual operação deve usar.",
+       "Trocar o problema por cópia de números."
+      ],
+      "correta": 0
+     }
+    },
+    {
+     "n": 8,
+     "titulo": "Aula 8 · Avaliação acessível — Aplicar ao planejamento",
+     "conteudo": "<p><strong>Objetivo:</strong> Produzir critérios comuns e apoios apropriados à habilidade avaliada.</p><p>Uma prova de problemas matemáticos com enunciados longos dificulta observar a estratégia de cálculo do 5º ano.</p><p>Monte uma rubrica com compreensão da relação, estratégia e justificativa. Compare respostas com apoio visual e oral usando os mesmos descritores. Oriente a revisão do apoio com base no desempenho e na autonomia, mantendo o registro restrito à equipe autorizada.</p><details><summary>Transcrição da videoaula</summary><p>Aplicar ao planejamento\nUma prova de problemas matemáticos com enunciados longos dificulta observar a estratégia de cálculo do 5º ano.</p><p>Avaliação acessível\nMonte uma rubrica com compreensão da relação, estratégia e justificativa. Compare respostas com apoio visual e oral usando os mesmos descritores. Oriente a revisão do apoio com base no desempenho e na autonomia, mantendo o registro restrito à equipe</p><p>Avaliação acessível\nautorizada.</p><p>Pare e registre\nAdapte o procedimento de “Avaliação acessível” a uma situação do seu segmento. Indique um critério verificável e como registrá-lo.</p></details><h3>Aplicação</h3><p>Adapte o procedimento de “Avaliação acessível” a uma situação do seu segmento. Indique um critério verificável e como registrá-lo.</p>",
+     "video": "AVA/videoaulas/aula_08.mp4",
+     "duracao": 98,
+     "quiz": {
+      "enunciado": "O que registrar para orientar a revisão?",
+      "opcoes": [
+       "Somente uma nota geral de comportamento.",
+       "Tipo de apoio, evidência de aprendizagem e data de reavaliação.",
+       "Informações clínicas em uma pasta pública."
+      ],
+      "correta": 1
+     }
+    }
+   ],
+   "oficina": {
+    "conteudo": "<ol><li>Reescreva um problema matemático para diminuir a carga de leitura sem dar pistas sobre a operação. Crie duas respostas simuladas, uma com erro conceitual e outra com erro de cálculo. Corrija pelo mesmo critério e indique o apoio a testar.</li><li>Entregue no AVA: Par de itens e rubrica preenchida para os dois exemplos.</li><li>Inclua uma adaptação para sua etapa ou função, descreva um limite da proposta e indique o que faria para testá-la.</li></ol><p>Use a situação fictícia do módulo. Prompt: “Com base no caso a seguir, proponha duas formas de produzir critérios comuns e apoios apropriados à habilidade avaliada. Separe observação de suposição e indique uma forma de conferir cada proposta.” Confira as saídas com o conteúdo e as fontes. Registre uma sugestão aproveitada, uma corrigida e o motivo. Se não usar ferramenta externa, faça a mesma comparação com dois rascunhos próprios.</p>",
+    "entregar": "Par de itens e rubrica preenchida para os dois exemplos.",
+    "duracao": 255
+   }
+  }
+ ],
+ "final": {
+  "conteudo": "<p>Plano de aula inclusiva com mapa de barreiras, adaptações, articulação com o AEE e evidências de aprendizagem.</p><ol><li>Identifique a turma fictícia, a habilidade e duas barreiras observáveis.</li><li>Redesenhe instruções, recursos e modos de participação. Descreva responsabilidades de regência e AEE.</li><li>Anexe um material acessível e uma rubrica comum. Defina quando reavaliar os apoios.</li></ol><p>Prazo e área de entrega definidos na turma do AVA. Use a rubrica da apostila.</p>",
+  "entregar": "Plano de aula inclusiva com mapa de barreiras, adaptações, articulação com o AEE e evidências de aprendizagem."
+ }
+}

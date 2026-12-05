@@ -1,0 +1,185 @@
+{
+ "codigo": "IEP-FC-07",
+ "pasta": "IEP-FC-07_letramento_racial_aplicado_ao_setor_publico",
+ "titulo": "Letramento Racial Aplicado ao Setor Público",
+ "area": "Formação de professores",
+ "carga_horaria": 30,
+ "descricao": "Identificar desigualdades raciais em rotinas escolares e propor práticas pedagógicas e administrativas com monitoramento.\n\nIEP-FC-07 · Formação continuada EaD assíncrona, 30 horas, quatro semanas.\n\nEmenta: Conceitos e barreiras institucionais; Currículo e representatividade; Acolhimento e encaminhamento; Indicadores, IA e plano de equidade.\n\nPúblico: Docentes, coordenação e equipes pedagógicas do Ensino Fundamental da rede municipal paulista. Inclui equipes de apoio, secretaria escolar e gestão das redes públicas.",
+ "plano": "<h3>Letramento Racial Aplicado ao Setor Público</h3><p>IEP-FC-07 · 30 horas · EaD exclusivamente assíncrona · 4 semanas sugeridas.</p><h3>Objetivo</h3><p>Identificar desigualdades raciais em rotinas escolares e propor práticas pedagógicas e administrativas com monitoramento.</p><h3>Público-alvo</h3><p>Docentes, coordenação e equipes pedagógicas do Ensino Fundamental da rede municipal paulista. Inclui equipes de apoio, secretaria escolar e gestão das redes públicas.</p><h3>Pré-requisitos</h3><p>Ensino médio completo para equipes de apoio. Para docentes e coordenação, atuação ou formação na área educacional. Navegação básica em AVA e leitura de textos em português.</p><h3>Ementa</h3><ol><li>Conceitos e barreiras institucionais</li><li>Currículo e representatividade</li><li>Acolhimento e encaminhamento</li><li>Indicadores, IA e plano de equidade</li></ol><h3>Como estudar</h3><p>Cada semana tem duas aulas com videoaula, texto e avaliação de fim de aula, e uma oficina prática com entrega no AVA. As videoaulas usam texto na tela, sem locução, e têm transcrição.</p><h3>Avaliação e certificação</h3><p>Oito avaliações de aula valem 40 pontos (5 cada). Quatro oficinas valem 40 pontos (10 cada). O trabalho final vale 20 pontos. A aprovação exige 70 de 100 pontos. Certificado emitido pelo IEP.</p><p>Rubrica das oficinas: coerência com o objetivo e com o caso (4), qualidade e acessibilidade do procedimento (4), evidência, limite e revisão (2). Rubrica do trabalho final: diagnóstico e objetivos (5), qualidade técnica e aplicabilidade (5), evidências e avaliação (5), acessibilidade, ética e fontes (5).</p><p><small>A aceitação para evolução funcional depende das regras e da validação da rede de vínculo.</small></p>",
+ "req_cargos": "Coordenador(a) pedagógico(a)\nDiretor(a) de escola\nEquipe de apoio escolar\nGestor(a) da rede pública\nOutro profissional da área pedagógica\nProfessor(a)\nSecretário(a) escolar\nVice-diretor(a)",
+ "req_texto": "Curso destinado a: Docentes, coordenação e equipes pedagógicas do Ensino Fundamental da rede municipal paulista. Inclui equipes de apoio, secretaria escolar e gestão das redes públicas. Pré-requisitos: Ensino médio completo para equipes de apoio. Para docentes e coordenação, atuação ou formação na área educacional. Navegação básica em AVA e leitura de textos em português.",
+ "modulos": [
+  {
+   "titulo": "Semana 1 · Conceitos e barreiras institucionais",
+   "aulas": [
+    {
+     "n": 1,
+     "titulo": "Aula 1 · Conceitos e barreiras institucionais — Analisar o caso",
+     "conteudo": "<p><strong>Objetivo:</strong> Distinguir práticas interpessoais de padrões institucionais.</p><p>A escola sempre comunica reuniões pelo mesmo aplicativo. Parte das famílias fica sem acesso e a equipe atribui as ausências a desinteresse.</p><p>Racismo interpessoal envolve interações e práticas discriminatórias. Racismo institucional pode se expressar em rotinas que produzem desvantagens persistentes, inclusive pela oferta de serviços. Um dado desigual justifica investigação de causas e escuta. A resposta deve examinar distribuição, barreiras e história local.</p><details><summary>Transcrição da videoaula</summary><p>Analisar o caso\nA escola sempre comunica reuniões pelo mesmo aplicativo. Parte das famílias fica sem acesso e a equipe atribui as ausências a desinteresse.</p><p>Conceitos e barreiras institucionais\nRacismo interpessoal envolve interações e práticas discriminatórias. Racismo institucional pode se expressar em rotinas que produzem desvantagens persistentes, inclusive pela oferta de serviços. Um dado desigual justifica investigação de causas e</p><p>Conceitos e barreiras institucionais\nescuta. A resposta deve examinar distribuição, barreiras e história local.</p><p>Pare e registre\nDescreva o obstáculo de “Conceitos e barreiras institucionais” no caso, a evidência que sustenta sua análise e uma pergunta a investigar.</p></details><h3>Aplicação</h3><p>Descreva o obstáculo de “Conceitos e barreiras institucionais” no caso, a evidência que sustenta sua análise e uma pergunta a investigar.</p>",
+     "video": "AVA/videoaulas/aula_01.mp4",
+     "duracao": 97,
+     "quiz": {
+      "enunciado": "Qual resposta permite investigar o acesso?",
+      "opcoes": [
+       "Mapear canais, escutar famílias e testar alternativas em condições comparáveis.",
+       "Presumir que todas as ausências têm a mesma causa.",
+       "Remover o convite de quem raramente comparece."
+      ],
+      "correta": 0
+     }
+    },
+    {
+     "n": 2,
+     "titulo": "Aula 2 · Conceitos e barreiras institucionais — Aplicar ao planejamento",
+     "conteudo": "<p><strong>Objetivo:</strong> Distinguir práticas interpessoais de padrões institucionais.</p><p>A escola sempre comunica reuniões pelo mesmo aplicativo. Parte das famílias fica sem acesso e a equipe atribui as ausências a desinteresse.</p><p>Mapeie canais, acesso e horários. Ouça famílias com perguntas abertas, preserve sigilo e compare alcance dos avisos com alternativas de comunicação. Registre mudanças de procedimento e revise as taxas agregadas de confirmação.</p><details><summary>Transcrição da videoaula</summary><p>Aplicar ao planejamento\nA escola sempre comunica reuniões pelo mesmo aplicativo. Parte das famílias fica sem acesso e a equipe atribui as ausências a desinteresse.</p><p>Conceitos e barreiras institucionais\nMapeie canais, acesso e horários. Ouça famílias com perguntas abertas, preserve sigilo e compare alcance dos avisos com alternativas de comunicação. Registre mudanças de procedimento e revise as taxas agregadas de confirmação.</p><p>Pare e registre\nAdapte o procedimento de “Conceitos e barreiras institucionais” a uma situação do seu segmento. Indique um critério verificável e como registrá-lo.</p></details><h3>Aplicação</h3><p>Adapte o procedimento de “Conceitos e barreiras institucionais” a uma situação do seu segmento. Indique um critério verificável e como registrá-lo.</p>",
+     "video": "AVA/videoaulas/aula_02.mp4",
+     "duracao": 98,
+     "quiz": {
+      "enunciado": "Por que revisar uma rotina aparentemente uniforme?",
+      "opcoes": [
+       "Toda desigualdade prova intenção individual.",
+       "A mesma regra pode ter efeitos distintos segundo as condições de acesso.",
+       "Uniformidade de procedimento garante igualdade de efeito."
+      ],
+      "correta": 1
+     }
+    }
+   ],
+   "oficina": {
+    "conteudo": "<ol><li>Mapeie uma rotina de comunicação escolar em três grupos fictícios, com diferentes horários de acesso. Anote duas hipóteses de barreira, uma fonte de dados válida e uma pergunta de escuta. Proponha testar um segundo canal.</li><li>Entregue no AVA: Mapa de atendimento com hipóteses, ação revisável e indicador.</li><li>Inclua uma adaptação para sua etapa ou função, descreva um limite da proposta e indique o que faria para testá-la.</li></ol><p>Use a situação fictícia do módulo. Prompt: “Com base no caso a seguir, proponha duas formas de distinguir práticas interpessoais de padrões institucionais. Separe observação de suposição e indique uma forma de conferir cada proposta.” Confira as saídas com o conteúdo e as fontes. Registre uma sugestão aproveitada, uma corrigida e o motivo. Se não usar ferramenta externa, faça a mesma comparação com dois rascunhos próprios.</p>",
+    "entregar": "Mapa de atendimento com hipóteses, ação revisável e indicador.",
+    "duracao": 255
+   }
+  },
+  {
+   "titulo": "Semana 2 · Currículo e representatividade",
+   "aulas": [
+    {
+     "n": 3,
+     "titulo": "Aula 3 · Currículo e representatividade — Analisar o caso",
+     "conteudo": "<p><strong>Objetivo:</strong> Revisar materiais segundo autoria, perspectiva e diversidade histórica.</p><p>Uma coleção apresenta população negra apenas em textos sobre escravidão e povos indígenas apenas no passado.</p><p>O art. 26-A da LDB prevê o estudo da história e cultura afro-brasileira e indígena no Ensino Fundamental e Médio. Planeje práticas ao longo do ano, com autorias diversas, contextos históricos e presença contemporânea. Evite tratar identidades e comunidades como homogêneas.</p><details><summary>Transcrição da videoaula</summary><p>Analisar o caso\nUma coleção apresenta população negra apenas em textos sobre escravidão e povos indígenas apenas no passado.</p><p>Currículo e representatividade\nO art. 26-A da LDB prevê o estudo da história e cultura afro-brasileira e indígena no Ensino Fundamental e Médio. Planeje práticas ao longo do ano, com autorias diversas, contextos históricos e presença contemporânea. Evite tratar identidades e</p><p>Currículo e representatividade\ncomunidades como homogêneas.</p><p>Pare e registre\nDescreva o obstáculo de “Currículo e representatividade” no caso, a evidência que sustenta sua análise e uma pergunta a investigar.</p></details><h3>Aplicação</h3><p>Descreva o obstáculo de “Currículo e representatividade” no caso, a evidência que sustenta sua análise e uma pergunta a investigar.</p>",
+     "video": "AVA/videoaulas/aula_03.mp4",
+     "duracao": 97,
+     "quiz": {
+      "enunciado": "Qual revisão amplia a representação?",
+      "opcoes": [
+       "Concentrar o tema em um único cartaz anual.",
+       "Trocar nomes das personagens sem discutir perspectivas.",
+       "Incluir fontes com autoria negra e indígena e contextos históricos e contemporâneos."
+      ],
+      "correta": 2
+     }
+    },
+    {
+     "n": 4,
+     "titulo": "Aula 4 · Currículo e representatividade — Aplicar ao planejamento",
+     "conteudo": "<p><strong>Objetivo:</strong> Revisar materiais segundo autoria, perspectiva e diversidade histórica.</p><p>Uma coleção apresenta população negra apenas em textos sobre escravidão e povos indígenas apenas no passado.</p><p>Monte inventário com autoria, perspectiva, período, território e papel das pessoas retratadas. Insira narrativas de autores negros e indígenas em diferentes componentes e confronte fontes. Avalie se os estudantes conseguem identificar perspectivas e contribuições.</p><details><summary>Transcrição da videoaula</summary><p>Aplicar ao planejamento\nUma coleção apresenta população negra apenas em textos sobre escravidão e povos indígenas apenas no passado.</p><p>Currículo e representatividade\nMonte inventário com autoria, perspectiva, período, território e papel das pessoas retratadas. Insira narrativas de autores negros e indígenas em diferentes componentes e confronte fontes. Avalie se os estudantes conseguem identificar perspectivas e</p><p>Currículo e representatividade\ncontribuições.</p><p>Pare e registre\nAdapte o procedimento de “Currículo e representatividade” a uma situação do seu segmento. Indique um critério verificável e como registrá-lo.</p></details><h3>Aplicação</h3><p>Adapte o procedimento de “Currículo e representatividade” a uma situação do seu segmento. Indique um critério verificável e como registrá-lo.</p>",
+     "video": "AVA/videoaulas/aula_04.mp4",
+     "duracao": 98,
+     "quiz": {
+      "enunciado": "Que pergunta ajuda a avaliar uma fonte?",
+      "opcoes": [
+       "Quem fala, de que contexto e que perspectivas o texto evidencia?",
+       "Qual página tem mais imagens?",
+       "O texto é mais longo que os demais?"
+      ],
+      "correta": 0
+     }
+    }
+   ],
+   "oficina": {
+    "conteudo": "<ol><li>Selecione três textos fictícios ou licenciados e analise autoria, época, contexto, representação e perspectiva. Acrescente fontes que aprofundem vozes negras e indígenas em períodos distintos. Escolha um critério para avaliar o novo conjunto.</li><li>Entregue no AVA: Inventário de fontes, com justificativa das substituições e aplicação em dois componentes.</li><li>Inclua uma adaptação para sua etapa ou função, descreva um limite da proposta e indique o que faria para testá-la.</li></ol><p>Use a situação fictícia do módulo. Prompt: “Com base no caso a seguir, proponha duas formas de revisar materiais segundo autoria, perspectiva e diversidade histórica. Separe observação de suposição e indique uma forma de conferir cada proposta.” Confira as saídas com o conteúdo e as fontes. Registre uma sugestão aproveitada, uma corrigida e o motivo. Se não usar ferramenta externa, faça a mesma comparação com dois rascunhos próprios.</p>",
+    "entregar": "Inventário de fontes, com justificativa das substituições e aplicação em dois componentes.",
+    "duracao": 255
+   }
+  },
+  {
+   "titulo": "Semana 3 · Acolhimento e encaminhamento",
+   "aulas": [
+    {
+     "n": 5,
+     "titulo": "Aula 5 · Acolhimento e encaminhamento — Analisar o caso",
+     "conteudo": "<p><strong>Objetivo:</strong> Planejar resposta pedagógica e institucional a uma situação de discriminação.</p><p>Durante atividade em grupo, um estudante relata ter sido ofendido por um comentário racial.</p><p>Acolha em espaço seguro, interrompa a situação e registre fatos pertinentes segundo o protocolo municipal. Proteja o estudante contra exposição e retaliação. Comunique a gestão pelos canais oficiais e acompanhe o encaminhamento. Trabalhe o tema coletivamente sem revelar a identidade de quem relatou.</p><details><summary>Transcrição da videoaula</summary><p>Analisar o caso\nDurante atividade em grupo, um estudante relata ter sido ofendido por um comentário racial.</p><p>Acolhimento e encaminhamento\nAcolha em espaço seguro, interrompa a situação e registre fatos pertinentes segundo o protocolo municipal. Proteja o estudante contra exposição e retaliação. Comunique a gestão pelos canais oficiais e acompanhe o encaminhamento. Trabalhe o tema</p><p>Acolhimento e encaminhamento\ncoletivamente sem revelar a identidade de quem relatou.</p><p>Pare e registre\nDescreva o obstáculo de “Acolhimento e encaminhamento” no caso, a evidência que sustenta sua análise e uma pergunta a investigar.</p></details><h3>Aplicação</h3><p>Descreva o obstáculo de “Acolhimento e encaminhamento” no caso, a evidência que sustenta sua análise e uma pergunta a investigar.</p>",
+     "video": "AVA/videoaulas/aula_05.mp4",
+     "duracao": 97,
+     "quiz": {
+      "enunciado": "Qual é uma primeira resposta adequada?",
+      "opcoes": [
+       "Pedir exposição do relato diante de toda a turma.",
+       "Interromper a situação, acolher o estudante e acionar o fluxo escolar com confidencialidade.",
+       "Adiar a escuta até que a turma vote sobre a gravidade."
+      ],
+      "correta": 1
+     }
+    },
+    {
+     "n": 6,
+     "titulo": "Aula 6 · Acolhimento e encaminhamento — Aplicar ao planejamento",
+     "conteudo": "<p><strong>Objetivo:</strong> Planejar resposta pedagógica e institucional a uma situação de discriminação.</p><p>Durante atividade em grupo, um estudante relata ter sido ofendido por um comentário racial.</p><p>No ensaio, a pessoa responsável ouve e informa próximos passos. A gestão verifica o fluxo de proteção, registra fatos e prazos e coordena a intervenção. A equipe combina acompanhamento da participação e do bem-estar nas semanas seguintes.</p><details><summary>Transcrição da videoaula</summary><p>Aplicar ao planejamento\nDurante atividade em grupo, um estudante relata ter sido ofendido por um comentário racial.</p><p>Acolhimento e encaminhamento\nNo ensaio, a pessoa responsável ouve e informa próximos passos. A gestão verifica o fluxo de proteção, registra fatos e prazos e coordena a intervenção. A equipe combina acompanhamento da participação e do bem-estar nas semanas seguintes.</p><p>Pare e registre\nAdapte o procedimento de “Acolhimento e encaminhamento” a uma situação do seu segmento. Indique um critério verificável e como registrá-lo.</p></details><h3>Aplicação</h3><p>Adapte o procedimento de “Acolhimento e encaminhamento” a uma situação do seu segmento. Indique um critério verificável e como registrá-lo.</p>",
+     "video": "AVA/videoaulas/aula_06.mp4",
+     "duracao": 98,
+     "quiz": {
+      "enunciado": "O que torna o acompanhamento verificável?",
+      "opcoes": [
+       "Guardar o relato em mural de livre acesso.",
+       "Considerar encerrado assim que a aula termina.",
+       "Definir responsável, prazo, ações e retorno pelo canal autorizado."
+      ],
+      "correta": 2
+     }
+    }
+   ],
+   "oficina": {
+    "conteudo": "<ol><li>Simule o relato de discriminação sem dados pessoais. Escreva frases de acolhimento, um modelo de registro factual e etapas do encaminhamento pela gestão. Inclua como informar os próximos passos sem expor o estudante.</li><li>Entregue no AVA: Fluxo de acolhimento e acompanhamento, com papéis e prazos.</li><li>Inclua uma adaptação para sua etapa ou função, descreva um limite da proposta e indique o que faria para testá-la.</li></ol><p>Use a situação fictícia do módulo. Prompt: “Com base no caso a seguir, proponha duas formas de planejar resposta pedagógica e institucional a uma situação de discriminação. Separe observação de suposição e indique uma forma de conferir cada proposta.” Confira as saídas com o conteúdo e as fontes. Registre uma sugestão aproveitada, uma corrigida e o motivo. Se não usar ferramenta externa, faça a mesma comparação com dois rascunhos próprios.</p>",
+    "entregar": "Fluxo de acolhimento e acompanhamento, com papéis e prazos.",
+    "duracao": 255
+   }
+  },
+  {
+   "titulo": "Semana 4 · Indicadores, IA e plano de equidade",
+   "aulas": [
+    {
+     "n": 7,
+     "titulo": "Aula 7 · Indicadores, IA e plano de equidade — Analisar o caso",
+     "conteudo": "<p><strong>Objetivo:</strong> Construir indicadores agregados e testar materiais em busca de estereótipos.</p><p>Uma equipe quer revisar exemplos produzidos por IA e monitorar acesso a um projeto de monitoria.</p><p>Para analisar equidade, defina universo, numerador, denominador e limitações. Use dados agregados e evite células que permitam identificar pessoas. Em saídas de IA, observe quem aparece em posições de autoridade, quais grupos são estereotipados e se as fontes existem.</p><details><summary>Transcrição da videoaula</summary><p>Analisar o caso\nUma equipe quer revisar exemplos produzidos por IA e monitorar acesso a um projeto de monitoria.</p><p>Indicadores, IA e plano de equidade\nPara analisar equidade, defina universo, numerador, denominador e limitações. Use dados agregados e evite células que permitam identificar pessoas. Em saídas de IA, observe quem aparece em posições de autoridade, quais grupos são estereotipados e se</p><p>Indicadores, IA e plano de equidade\nas fontes existem.</p><p>Pare e registre\nDescreva o obstáculo de “Indicadores, IA e plano de equidade” no caso, a evidência que sustenta sua análise e uma pergunta a investigar.</p></details><h3>Aplicação</h3><p>Descreva o obstáculo de “Indicadores, IA e plano de equidade” no caso, a evidência que sustenta sua análise e uma pergunta a investigar.</p>",
+     "video": "AVA/videoaulas/aula_07.mp4",
+     "duracao": 97,
+     "quiz": {
+      "enunciado": "Qual medida compara acesso proporcional?",
+      "opcoes": [
+       "40% e 60%, calculados com o total de cada grupo.",
+       "8 e 18, ignorando denominadores.",
+       "O total de 26 acessos como taxa em cada grupo."
+      ],
+      "correta": 0
+     }
+    },
+    {
+     "n": 8,
+     "titulo": "Aula 8 · Indicadores, IA e plano de equidade — Aplicar ao planejamento",
+     "conteudo": "<p><strong>Objetivo:</strong> Construir indicadores agregados e testar materiais em busca de estereótipos.</p><p>Uma equipe quer revisar exemplos produzidos por IA e monitorar acesso a um projeto de monitoria.</p><p>Em um conjunto fictício, 8 de 20 estudantes de um grupo acessaram o projeto e 18 de 30 de outro grupo acessaram. Compare 40% e 60%, investigue barreiras e planeje um novo canal de inscrição. Use exemplos fictícios para testar estereótipos em saídas de IA e revise em equipe.</p><details><summary>Transcrição da videoaula</summary><p>Aplicar ao planejamento\nUma equipe quer revisar exemplos produzidos por IA e monitorar acesso a um projeto de monitoria.</p><p>Indicadores, IA e plano de equidade\nEm um conjunto fictício, 8 de 20 estudantes de um grupo acessaram o projeto e 18 de 30 de outro grupo acessaram. Compare 40% e 60%, investigue barreiras e planeje um novo canal de inscrição. Use exemplos fictícios para testar estereótipos em saídas</p><p>Indicadores, IA e plano de equidade\nde IA e revise em equipe.</p><p>Pare e registre\nAdapte o procedimento de “Indicadores, IA e plano de equidade” a uma situação do seu segmento. Indique um critério verificável e como registrá-lo.</p></details><h3>Aplicação</h3><p>Adapte o procedimento de “Indicadores, IA e plano de equidade” a uma situação do seu segmento. Indique um critério verificável e como registrá-lo.</p>",
+     "video": "AVA/videoaulas/aula_08.mp4",
+     "duracao": 98,
+     "quiz": {
+      "enunciado": "Qual prática é indicada na revisão de exemplos gerados?",
+      "opcoes": [
+       "Pedir à IA que atribua raça a estudantes por fotografia.",
+       "Checar estereótipos, autoria das fontes e distribuição de papéis em casos fictícios.",
+       "Divulgar planilha nominal com pertencimento racial."
+      ],
+      "correta": 1
+     }
+    }
+   ],
+   "oficina": {
+    "conteudo": "<ol><li>Calcule as taxas de acesso no exemplo e descreva que dado adicional explicaria a diferença. Compare dois materiais fictícios, identifique estereótipos e reescreva um exemplo. Defina a periodicidade de monitoramento agregado.</li><li>Entregue no AVA: Painel sintético de indicadores e ficha de revisão de representatividade.</li><li>Inclua uma adaptação para sua etapa ou função, descreva um limite da proposta e indique o que faria para testá-la.</li></ol><p>Use a situação fictícia do módulo. Prompt: “Com base no caso a seguir, proponha duas formas de construir indicadores agregados e testar materiais em busca de estereótipos. Separe observação de suposição e indique uma forma de conferir cada proposta.” Confira as saídas com o conteúdo e as fontes. Registre uma sugestão aproveitada, uma corrigida e o motivo. Se não usar ferramenta externa, faça a mesma comparação com dois rascunhos próprios.</p>",
+    "entregar": "Painel sintético de indicadores e ficha de revisão de representatividade.",
+    "duracao": 255
+   }
+  }
+ ],
+ "final": {
+  "conteudo": "<p>Plano de ação antirracista com auditoria, revisão curricular, protocolo de acolhimento e indicador agregado.</p><ol><li>Escolha rotina ou componente curricular e diagnostique duas barreiras com dados fictícios.</li><li>Proponha mudanças nas fontes e nas práticas de atendimento ou acolhimento, com atribuições.</li><li>Inclua indicador agregado, forma de preservação de sigilo, prazo e modo de reavaliação.</li></ol><p>Prazo e área de entrega definidos na turma do AVA. Use a rubrica da apostila.</p>",
+  "entregar": "Plano de ação antirracista com auditoria, revisão curricular, protocolo de acolhimento e indicador agregado."
+ }
+}

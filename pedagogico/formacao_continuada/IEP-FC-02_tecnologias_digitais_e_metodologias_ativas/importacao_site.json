@@ -1,0 +1,185 @@
+{
+ "codigo": "IEP-FC-02",
+ "pasta": "IEP-FC-02_tecnologias_digitais_e_metodologias_ativas",
+ "titulo": "Tecnologias Digitais e Metodologias Ativas",
+ "area": "Formação de professores",
+ "carga_horaria": 30,
+ "descricao": "Selecionar tecnologias por finalidade pedagógica e criar sequências que ampliem participação, autoria e feedback.\n\nIEP-FC-02 · Formação continuada EaD assíncrona, 30 horas, quatro semanas.\n\nEmenta: Objetivo antes da ferramenta; Rotação e sala de aula invertida; Projetos, autoria e cidadania digital; Feedback digital e acessibilidade.\n\nPúblico: Docentes, coordenação e equipes pedagógicas do Ensino Fundamental da rede municipal paulista.",
+ "plano": "<h3>Tecnologias Digitais e Metodologias Ativas</h3><p>IEP-FC-02 · 30 horas · EaD exclusivamente assíncrona · 4 semanas sugeridas.</p><h3>Objetivo</h3><p>Selecionar tecnologias por finalidade pedagógica e criar sequências que ampliem participação, autoria e feedback.</p><h3>Público-alvo</h3><p>Docentes, coordenação e equipes pedagógicas do Ensino Fundamental da rede municipal paulista.</p><h3>Pré-requisitos</h3><p>Ensino médio completo para equipes de apoio. Para docentes e coordenação, atuação ou formação na área educacional. Navegação básica em AVA e leitura de textos em português.</p><h3>Ementa</h3><ol><li>Objetivo antes da ferramenta</li><li>Rotação e sala de aula invertida</li><li>Projetos, autoria e cidadania digital</li><li>Feedback digital e acessibilidade</li></ol><h3>Como estudar</h3><p>Cada semana tem duas aulas com videoaula, texto e avaliação de fim de aula, e uma oficina prática com entrega no AVA. As videoaulas usam texto na tela, sem locução, e têm transcrição.</p><h3>Avaliação e certificação</h3><p>Oito avaliações de aula valem 40 pontos (5 cada). Quatro oficinas valem 40 pontos (10 cada). O trabalho final vale 20 pontos. A aprovação exige 70 de 100 pontos. Certificado emitido pelo IEP.</p><p>Rubrica das oficinas: coerência com o objetivo e com o caso (4), qualidade e acessibilidade do procedimento (4), evidência, limite e revisão (2). Rubrica do trabalho final: diagnóstico e objetivos (5), qualidade técnica e aplicabilidade (5), evidências e avaliação (5), acessibilidade, ética e fontes (5).</p><p><small>A aceitação para evolução funcional depende das regras e da validação da rede de vínculo.</small></p>",
+ "req_cargos": "Coordenador(a) pedagógico(a)\nDiretor(a) de escola\nOutro profissional da área pedagógica\nProfessor(a)\nVice-diretor(a)",
+ "req_texto": "Curso destinado a: Docentes, coordenação e equipes pedagógicas do Ensino Fundamental da rede municipal paulista. Pré-requisitos: Ensino médio completo para equipes de apoio. Para docentes e coordenação, atuação ou formação na área educacional. Navegação básica em AVA e leitura de textos em português.",
+ "modulos": [
+  {
+   "titulo": "Semana 1 · Objetivo antes da ferramenta",
+   "aulas": [
+    {
+     "n": 1,
+     "titulo": "Aula 1 · Objetivo antes da ferramenta — Analisar o caso",
+     "conteudo": "<p><strong>Objetivo:</strong> Relacionar uma tecnologia a uma evidência de aprendizagem.</p><p>A escola tem seis tablets para 30 estudantes e internet instável.</p><p>Comece com uma ação observável: explicar, comparar, argumentar ou revisar. Escolha um recurso que facilite essa ação e defina o que ficará como evidência. Uma ferramenta que apenas digitaliza uma ficha pode ser adequada se melhora a devolutiva. Teste a operação com o tempo e a conectividade reais.</p><details><summary>Transcrição da videoaula</summary><p>Analisar o caso\nA escola tem seis tablets para 30 estudantes e internet instável.</p><p>Objetivo antes da ferramenta\nComece com uma ação observável: explicar, comparar, argumentar ou revisar. Escolha um recurso que facilite essa ação e defina o que ficará como evidência. Uma ferramenta que apenas digitaliza uma ficha pode ser adequada se melhora a devolutiva. Teste</p><p>Objetivo antes da ferramenta\na operação com o tempo e a conectividade reais.</p><p>Pare e registre\nDescreva o obstáculo de “Objetivo antes da ferramenta” no caso, a evidência que sustenta sua análise e uma pergunta a investigar.</p></details><h3>Aplicação</h3><p>Descreva o obstáculo de “Objetivo antes da ferramenta” no caso, a evidência que sustenta sua análise e uma pergunta a investigar.</p>",
+     "video": "AVA/videoaulas/aula_01.mp4",
+     "duracao": 97,
+     "quiz": {
+      "enunciado": "Que critério orienta a escolha do recurso?",
+      "opcoes": [
+       "A ferramenta com o maior número de efeitos visuais.",
+       "A contribuição para a habilidade e a evidência que será observada.",
+       "A obrigatoriedade de celular individual."
+      ],
+      "correta": 1
+     }
+    },
+    {
+     "n": 2,
+     "titulo": "Aula 2 · Objetivo antes da ferramenta — Aplicar ao planejamento",
+     "conteudo": "<p><strong>Objetivo:</strong> Relacionar uma tecnologia a uma evidência de aprendizagem.</p><p>A escola tem seis tablets para 30 estudantes e internet instável.</p><p>Em Geografia, grupos marcam em um mapa pontos de sombra e registram justificativas. Uma estação usa tablet sem conexão, outra usa mapa impresso. Todos passam pelo mesmo critério: localização correta e justificativa associada a uma evidência do percurso.</p><details><summary>Transcrição da videoaula</summary><p>Aplicar ao planejamento\nA escola tem seis tablets para 30 estudantes e internet instável.</p><p>Objetivo antes da ferramenta\nEm Geografia, grupos marcam em um mapa pontos de sombra e registram justificativas. Uma estação usa tablet sem conexão, outra usa mapa impresso. Todos passam pelo mesmo critério: localização correta e justificativa associada a uma evidência do</p><p>Objetivo antes da ferramenta\npercurso.</p><p>Pare e registre\nAdapte o procedimento de “Objetivo antes da ferramenta” a uma situação do seu segmento. Indique um critério verificável e como registrá-lo.</p></details><h3>Aplicação</h3><p>Adapte o procedimento de “Objetivo antes da ferramenta” a uma situação do seu segmento. Indique um critério verificável e como registrá-lo.</p>",
+     "video": "AVA/videoaulas/aula_02.mp4",
+     "duracao": 98,
+     "quiz": {
+      "enunciado": "Como lidar com conexão instável?",
+      "opcoes": [
+       "Transferir toda a prática para casa.",
+       "Cancelar o registro quando o AVA oscilar.",
+       "Preparar uma atividade off-line com o mesmo objetivo e critério."
+      ],
+      "correta": 2
+     }
+    }
+   ],
+   "oficina": {
+    "conteudo": "<ol><li>Desenhe uma estação on-line e outra off-line para estudar diferenças de temperatura em dois pontos da escola. Compare quantidade de dispositivos, tempo, dados usados e critério de aprendizagem. Estime quantos grupos podem trabalhar em paralelo.</li><li>Entregue no AVA: Quadro de decisão entre recurso digital e equivalente impresso.</li><li>Inclua uma adaptação para sua etapa ou função, descreva um limite da proposta e indique o que faria para testá-la.</li></ol><p>Use a situação fictícia do módulo. Prompt: “Com base no caso a seguir, proponha duas formas de relacionar uma tecnologia a uma evidência de aprendizagem. Separe observação de suposição e indique uma forma de conferir cada proposta.” Confira as saídas com o conteúdo e as fontes. Registre uma sugestão aproveitada, uma corrigida e o motivo. Se não usar ferramenta externa, faça a mesma comparação com dois rascunhos próprios.</p>",
+    "entregar": "Quadro de decisão entre recurso digital e equivalente impresso.",
+    "duracao": 255
+   }
+  },
+  {
+   "titulo": "Semana 2 · Rotação e sala de aula invertida",
+   "aulas": [
+    {
+     "n": 3,
+     "titulo": "Aula 3 · Rotação e sala de aula invertida — Analisar o caso",
+     "conteudo": "<p><strong>Objetivo:</strong> Distribuir estações ou preparação prévia com mediação e equidade.</p><p>Em Ciências, parte da turma não acessa vídeos em casa.</p><p>Na rotação há tarefas curtas com propósitos complementares. Uma tarefa pode introduzir dados, outra testar uma explicação e outra comparar resultados. Na aula invertida, materiais prévios liberam tempo para aplicar e discutir conceitos. Organize um acesso na escola ou uma versão leve para evitar dependência do equipamento doméstico.</p><details><summary>Transcrição da videoaula</summary><p>Analisar o caso\nEm Ciências, parte da turma não acessa vídeos em casa.</p><p>Rotação e sala de aula invertida\nNa rotação há tarefas curtas com propósitos complementares. Uma tarefa pode introduzir dados, outra testar uma explicação e outra comparar resultados. Na aula invertida, materiais prévios liberam tempo para aplicar e discutir conceitos. Organize um</p><p>Rotação e sala de aula invertida\nacesso na escola ou uma versão leve para evitar dependência do equipamento doméstico.</p><p>Pare e registre\nDescreva o obstáculo de “Rotação e sala de aula invertida” no caso, a evidência que sustenta sua análise e uma pergunta a investigar.</p></details><h3>Aplicação</h3><p>Descreva o obstáculo de “Rotação e sala de aula invertida” no caso, a evidência que sustenta sua análise e uma pergunta a investigar.</p>",
+     "video": "AVA/videoaulas/aula_03.mp4",
+     "duracao": 97,
+     "quiz": {
+      "enunciado": "Como garantir acesso ao preparo prévio?",
+      "opcoes": [
+       "Oferecer versão leve e tempo de acesso na escola.",
+       "Excluir quem não assistiu em casa.",
+       "Contar cliques como prova de compreensão."
+      ],
+      "correta": 0
+     }
+    },
+    {
+     "n": 4,
+     "titulo": "Aula 4 · Rotação e sala de aula invertida — Aplicar ao planejamento",
+     "conteudo": "<p><strong>Objetivo:</strong> Distribuir estações ou preparação prévia com mediação e equidade.</p><p>Em Ciências, parte da turma não acessa vídeos em casa.</p><p>Divida 45 minutos em 5 de abertura, três estações de 10 e 10 de síntese. Disponibilize transcrição e reserve uma estação de consulta. Ao final, cada estudante escreve uma conclusão própria apoiada em um dado coletado.</p><details><summary>Transcrição da videoaula</summary><p>Aplicar ao planejamento\nEm Ciências, parte da turma não acessa vídeos em casa.</p><p>Rotação e sala de aula invertida\nDivida 45 minutos em 5 de abertura, três estações de 10 e 10 de síntese. Disponibilize transcrição e reserve uma estação de consulta. Ao final, cada estudante escreve uma conclusão própria apoiada em um dado coletado.</p><p>Pare e registre\nAdapte o procedimento de “Rotação e sala de aula invertida” a uma situação do seu segmento. Indique um critério verificável e como registrá-lo.</p></details><h3>Aplicação</h3><p>Adapte o procedimento de “Rotação e sala de aula invertida” a uma situação do seu segmento. Indique um critério verificável e como registrá-lo.</p>",
+     "video": "AVA/videoaulas/aula_04.mp4",
+     "duracao": 98,
+     "quiz": {
+      "enunciado": "Qual tarefa sustenta a síntese individual?",
+      "opcoes": [
+       "Repetir a ordem em que os grupos circularam.",
+       "Explicar uma conclusão com um dado da estação.",
+       "Marcar presença sem produzir resposta."
+      ],
+      "correta": 1
+     }
+    }
+   ],
+   "oficina": {
+    "conteudo": "<ol><li>Planeje três estações de 10 minutos. Para cada uma, escreva instruções, produto breve e condição para passar à próxima. Simule um atraso de cinco minutos e redesenhe a circulação sem excluir quem precisa de mais tempo.</li><li>Entregue no AVA: Mapa de rotação e síntese individual em um parágrafo.</li><li>Inclua uma adaptação para sua etapa ou função, descreva um limite da proposta e indique o que faria para testá-la.</li></ol><p>Use a situação fictícia do módulo. Prompt: “Com base no caso a seguir, proponha duas formas de distribuir estações ou preparação prévia com mediação e equidade. Separe observação de suposição e indique uma forma de conferir cada proposta.” Confira as saídas com o conteúdo e as fontes. Registre uma sugestão aproveitada, uma corrigida e o motivo. Se não usar ferramenta externa, faça a mesma comparação com dois rascunhos próprios.</p>",
+    "entregar": "Mapa de rotação e síntese individual em um parágrafo.",
+    "duracao": 255
+   }
+  },
+  {
+   "titulo": "Semana 3 · Projetos, autoria e cidadania digital",
+   "aulas": [
+    {
+     "n": 5,
+     "titulo": "Aula 5 · Projetos, autoria e cidadania digital — Analisar o caso",
+     "conteudo": "<p><strong>Objetivo:</strong> Organizar investigação com fontes, papéis e produto revisável.</p><p>O 8º ano produz recomendações sobre desperdício de água para a comunidade escolar.</p><p>Um projeto exige questão orientadora, produto útil, fontes verificáveis e momentos de revisão. Antes de publicar, confirme autorização e regras locais, minimize exposição de dados e atribua autoria. Faça as equipes alternarem papéis para distribuir decisões e evitar concentração do trabalho.</p><details><summary>Transcrição da videoaula</summary><p>Analisar o caso\nO 8º ano produz recomendações sobre desperdício de água para a comunidade escolar.</p><p>Projetos, autoria e cidadania digital\nUm projeto exige questão orientadora, produto útil, fontes verificáveis e momentos de revisão. Antes de publicar, confirme autorização e regras locais, minimize exposição de dados e atribua autoria. Faça as equipes alternarem papéis para distribuir</p><p>Projetos, autoria e cidadania digital\ndecisões e evitar concentração do trabalho.</p><p>Pare e registre\nDescreva o obstáculo de “Projetos, autoria e cidadania digital” no caso, a evidência que sustenta sua análise e uma pergunta a investigar.</p></details><h3>Aplicação</h3><p>Descreva o obstáculo de “Projetos, autoria e cidadania digital” no caso, a evidência que sustenta sua análise e uma pergunta a investigar.</p>",
+     "video": "AVA/videoaulas/aula_05.mp4",
+     "duracao": 97,
+     "quiz": {
+      "enunciado": "Qual evidência mostra autoria responsável?",
+      "opcoes": [
+       "A quantidade de imagens copiadas.",
+       "A publicação automática de fotos dos estudantes.",
+       "Referências, dados do grupo e versões revisadas com justificativas."
+      ],
+      "correta": 2
+     }
+    },
+    {
+     "n": 6,
+     "titulo": "Aula 6 · Projetos, autoria e cidadania digital — Aplicar ao planejamento",
+     "conteudo": "<p><strong>Objetivo:</strong> Organizar investigação com fontes, papéis e produto revisável.</p><p>O 8º ano produz recomendações sobre desperdício de água para a comunidade escolar.</p><p>Use a pergunta “Como reduzir o desperdício nos bebedouros?”. Grupos medem volumes com roteiro comum, registram limites da medida, conferem fontes e prototipam cartaz acessível. A devolutiva pede que cada recomendação indique dado, ação e responsável.</p><details><summary>Transcrição da videoaula</summary><p>Aplicar ao planejamento\nO 8º ano produz recomendações sobre desperdício de água para a comunidade escolar.</p><p>Projetos, autoria e cidadania digital\nUse a pergunta “Como reduzir o desperdício nos bebedouros?”. Grupos medem volumes com roteiro comum, registram limites da medida, conferem fontes e prototipam cartaz acessível. A devolutiva pede que cada recomendação indique dado, ação e responsável.</p><p>Pare e registre\nAdapte o procedimento de “Projetos, autoria e cidadania digital” a uma situação do seu segmento. Indique um critério verificável e como registrá-lo.</p></details><h3>Aplicação</h3><p>Adapte o procedimento de “Projetos, autoria e cidadania digital” a uma situação do seu segmento. Indique um critério verificável e como registrá-lo.</p>",
+     "video": "AVA/videoaulas/aula_06.mp4",
+     "duracao": 98,
+     "quiz": {
+      "enunciado": "Que critério melhora a recomendação ao público?",
+      "opcoes": [
+       "Relacionar a ação proposta a dados verificados e explicar seus limites.",
+       "Priorizar um slogan chamativo sem explicar o problema.",
+       "Publicar antes da revisão para obter mais visualizações."
+      ],
+      "correta": 0
+     }
+    }
+   ],
+   "oficina": {
+    "conteudo": "<ol><li>Estruture a investigação da água em quatro ações: pergunta, coleta, validação e comunicação. Proponha dois papéis rotativos e aponte como se verificará a autoria de cada estudante. Inclua uma alternativa sem imagens identificáveis.</li><li>Entregue no AVA: Quadro de projeto com versão inicial, devolutiva e revisão planejada.</li><li>Inclua uma adaptação para sua etapa ou função, descreva um limite da proposta e indique o que faria para testá-la.</li></ol><p>Use a situação fictícia do módulo. Prompt: “Com base no caso a seguir, proponha duas formas de organizar investigação com fontes, papéis e produto revisável. Separe observação de suposição e indique uma forma de conferir cada proposta.” Confira as saídas com o conteúdo e as fontes. Registre uma sugestão aproveitada, uma corrigida e o motivo. Se não usar ferramenta externa, faça a mesma comparação com dois rascunhos próprios.</p>",
+    "entregar": "Quadro de projeto com versão inicial, devolutiva e revisão planejada.",
+    "duracao": 255
+   }
+  },
+  {
+   "titulo": "Semana 4 · Feedback digital e acessibilidade",
+   "aulas": [
+    {
+     "n": 7,
+     "titulo": "Aula 7 · Feedback digital e acessibilidade — Analisar o caso",
+     "conteudo": "<p><strong>Objetivo:</strong> Planejar devolutivas curtas, revisão e acessibilidade de conteúdos.</p><p>Uma turma entrega áudios e textos justificando posições em um debate.</p><p>Feedback formativo descreve o que a entrega já evidencia, o que ainda falta e um próximo passo. Ofereça opção em texto para instruções sonoras, contraste e navegação por títulos. Evite que qualidade do equipamento influencie a nota quando o objetivo é argumentação.</p><details><summary>Transcrição da videoaula</summary><p>Analisar o caso\nUma turma entrega áudios e textos justificando posições em um debate.</p><p>Feedback digital e acessibilidade\nFeedback formativo descreve o que a entrega já evidencia, o que ainda falta e um próximo passo. Ofereça opção em texto para instruções sonoras, contraste e navegação por títulos. Evite que qualidade do equipamento influencie a nota quando o objetivo</p><p>Feedback digital e acessibilidade\né argumentação.</p><p>Pare e registre\nDescreva o obstáculo de “Feedback digital e acessibilidade” no caso, a evidência que sustenta sua análise e uma pergunta a investigar.</p></details><h3>Aplicação</h3><p>Descreva o obstáculo de “Feedback digital e acessibilidade” no caso, a evidência que sustenta sua análise e uma pergunta a investigar.</p>",
+     "video": "AVA/videoaulas/aula_07.mp4",
+     "duracao": 97,
+     "quiz": {
+      "enunciado": "Qual devolutiva orienta revisão?",
+      "opcoes": [
+       "Escrever “melhore” sem detalhar a ação.",
+       "Indicar a evidência já presente e pedir um próximo passo verificável.",
+       "Comentar apenas o formato do arquivo."
+      ],
+      "correta": 1
+     }
+    },
+    {
+     "n": 8,
+     "titulo": "Aula 8 · Feedback digital e acessibilidade — Aplicar ao planejamento",
+     "conteudo": "<p><strong>Objetivo:</strong> Planejar devolutivas curtas, revisão e acessibilidade de conteúdos.</p><p>Uma turma entrega áudios e textos justificando posições em um debate.</p><p>Use três critérios: tese, evidência e vínculo entre ambas. Dê um exemplo de devolutiva: “Sua tese está clara. Acrescente um dado do texto e explique por que ele sustenta a conclusão.” Solicite nova versão e compare um critério antes e depois.</p><details><summary>Transcrição da videoaula</summary><p>Aplicar ao planejamento\nUma turma entrega áudios e textos justificando posições em um debate.</p><p>Feedback digital e acessibilidade\nUse três critérios: tese, evidência e vínculo entre ambas. Dê um exemplo de devolutiva: “Sua tese está clara. Acrescente um dado do texto e explique por que ele sustenta a conclusão.” Solicite nova versão e compare um critério antes e depois.</p><p>Pare e registre\nAdapte o procedimento de “Feedback digital e acessibilidade” a uma situação do seu segmento. Indique um critério verificável e como registrá-lo.</p></details><h3>Aplicação</h3><p>Adapte o procedimento de “Feedback digital e acessibilidade” a uma situação do seu segmento. Indique um critério verificável e como registrá-lo.</p>",
+     "video": "AVA/videoaulas/aula_08.mp4",
+     "duracao": 98,
+     "quiz": {
+      "enunciado": "Como comparar áudio e texto de forma justa?",
+      "opcoes": [
+       "Dar bônus automático ao arquivo com melhor qualidade técnica.",
+       "Usar listas diferentes de habilidades sem relação com o objetivo.",
+       "Aplicar os mesmos critérios de argumentação com formas acessíveis de entrega."
+      ],
+      "correta": 2
+     }
+    }
+   ],
+   "oficina": {
+    "conteudo": "<ol><li>Produza duas respostas fictícias para o debate, uma com tese sem evidência e outra com evidência pouco relacionada. Escreva feedback descritivo e um pedido de revisão para ambas. Simule a nova versão de uma delas e marque o avanço.</li><li>Entregue no AVA: Rubrica aplicada ao antes e depois, com feedback escrito acessível.</li><li>Inclua uma adaptação para sua etapa ou função, descreva um limite da proposta e indique o que faria para testá-la.</li></ol><p>Use a situação fictícia do módulo. Prompt: “Com base no caso a seguir, proponha duas formas de planejar devolutivas curtas, revisão e acessibilidade de conteúdos. Separe observação de suposição e indique uma forma de conferir cada proposta.” Confira as saídas com o conteúdo e as fontes. Registre uma sugestão aproveitada, uma corrigida e o motivo. Se não usar ferramenta externa, faça a mesma comparação com dois rascunhos próprios.</p>",
+    "entregar": "Rubrica aplicada ao antes e depois, com feedback escrito acessível.",
+    "duracao": 255
+   }
+  }
+ ],
+ "final": {
+  "conteudo": "<p>Sequência de três aulas com investigação, produção digital ou equivalente off-line, feedback e plano de acessibilidade.</p><ol><li>Defina a habilidade e a evidência esperada para as três aulas.</li><li>Inclua questão orientadora, duas formas de acesso e produto da turma. Indique os papéis e os recursos.</li><li>Proponha devolutiva, revisão do produto e regra de autoria ou uso de dados.</li></ol><p>Prazo e área de entrega definidos na turma do AVA. Use a rubrica da apostila.</p>",
+  "entregar": "Sequência de três aulas com investigação, produção digital ou equivalente off-line, feedback e plano de acessibilidade."
+ }
+}
