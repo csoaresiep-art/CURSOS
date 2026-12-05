@@ -1,0 +1,8 @@
+Analisar o caso
+A secretaria quer rascunhar uma resposta sobre calendário, utilizando apenas um comunicado público fictício.
+
+Instruções, fontes e verificação
+Especifique tarefa, contexto, fonte admitida e formato. Exija que a saída indique trechos de apoio e sinalize informações ausentes. Verifique as citações no original. Uma resposta bem escrita pode esconder datas invertidas ou instruções inexistentes.
+
+Pare e registre
+Descreva o obstáculo de “Instruções, fontes e verificação” no caso, a evidência que sustenta sua análise e uma pergunta a investigar.

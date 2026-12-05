@@ -1,0 +1,8 @@
+Aula 01 — B. A pergunta aberta identifica processos, condições e necessidades.
+Aula 02 — C. Uma mensagem acionável diminui dúvidas previsíveis.
+Aula 03 — A. O histórico e a responsabilidade ajudam a resolver a divergência.
+Aula 04 — B. O registro dá continuidade ao processo e permite auditoria interna.
+Aula 05 — C. A descrição observável orienta a correção e um novo teste.
+Aula 06 — A. O teste demonstra se a pessoa consegue usar o serviço.
+Aula 07 — B. Os indicadores observam resultado e qualidade do serviço.
+Aula 08 — C. Validação humana e dados mínimos reduzem riscos de erro e exposição.

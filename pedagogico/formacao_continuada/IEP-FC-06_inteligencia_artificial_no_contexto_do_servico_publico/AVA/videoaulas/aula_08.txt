@@ -1,0 +1,11 @@
+Aplicar ao planejamento
+O município quer testar rascunhos de mensagens internas sobre manutenção.
+
+Piloto e avaliação de qualidade
+Teste dez solicitações fictícias e registre correto, corrigido ou rejeitado. Aceite o processo somente com revisão de 100% das mensagens e nenhum erro crítico publicado. Pare se surgirem dados indevidos ou se a revisão custar mais tempo que o fluxo
+
+Piloto e avaliação de qualidade
+anterior.
+
+Pare e registre
+Adapte o procedimento de “Piloto e avaliação de qualidade” a uma situação do seu segmento. Indique um critério verificável e como registrá-lo.

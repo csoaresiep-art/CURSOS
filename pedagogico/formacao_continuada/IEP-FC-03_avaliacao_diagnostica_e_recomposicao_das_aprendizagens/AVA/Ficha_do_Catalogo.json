@@ -1,0 +1,20 @@
+{
+  "codigo": "IEP-FC-03",
+  "curso": "Avaliação Diagnóstica e Recomposição das Aprendizagens",
+  "area": "Avaliação e currículo",
+  "modalidade": "EaD assíncrona",
+  "carga_horaria": 30,
+  "duracao_sugerida_semanas": 4,
+  "publico": "Docentes, coordenação e equipes pedagógicas do Ensino Fundamental da rede municipal paulista.",
+  "pre_requisitos": "Ensino médio completo para equipes de apoio. Para docentes e coordenação, atuação ou formação na área educacional. Navegação básica em AVA e leitura de textos em português.",
+  "ementa": [
+    "Diagnóstico e matriz de habilidades",
+    "Erros, padrões e agrupamentos",
+    "Intervenções de recomposição",
+    "Reavaliação e decisões"
+  ],
+  "objetivo": "Construir instrumentos diagnósticos, interpretar respostas e planejar ciclos de intervenção com monitoramento.",
+  "certificacao": "IEP",
+  "avaliacao": "70/100; 8 quizzes, 4 oficinas e projeto final",
+  "horarios_obrigatorios": []
+}

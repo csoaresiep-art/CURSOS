@@ -1,0 +1,11 @@
+Analisar o caso
+A equipe deseja usar IA para rascunhar perguntas frequentes sobre um serviço.
+
+Plano de adoção e uso responsável de IA
+Defina problema, linha de base, critérios de qualidade e limite do piloto. IA pode ajudar com rascunhos, enquanto a equipe mantém responsabilidade pelo conteúdo e consulta as fontes oficiais aprovadas. Use apenas exemplos fictícios ou públicos
+
+Plano de adoção e uso responsável de IA
+autorizados.
+
+Pare e registre
+Descreva o obstáculo de “Plano de adoção e uso responsável de IA” no caso, a evidência que sustenta sua análise e uma pergunta a investigar.

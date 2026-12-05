@@ -1,0 +1,47 @@
+::IEP-FC-06 Aula 01::Qual aplicação corresponde à classificação? {
+~Inventar uma portaria e divulgar seu teor.#Revise o estudo de caso e o critério da aula.
+~Prever a localização de uma pessoa pelo nome.#Revise o estudo de caso e o critério da aula.
+=Colocar perguntas fictícias nas categorias transporte, calendário e matrícula.#A saída esperada é uma categoria previamente definida.
+}
+
+::IEP-FC-06 Aula 02::Como lidar com uma pergunta ambígua? {
+=Encaminhar para revisão humana com indicação de baixa certeza.#A abstenção explícita evita encaminhamentos indevidos silenciosos.
+~Forçar uma categoria para parecer resolvida.#Revise o estudo de caso e o critério da aula.
+~Excluir a pergunta sem registrar.#Revise o estudo de caso e o critério da aula.
+}
+
+::IEP-FC-06 Aula 03::Qual resposta atende ao comunicado? {
+~Diz que a retirada ocorre em 16 de maio.#Revise o estudo de caso e o critério da aula.
+=Informa período e horário e diz que a data de retirada ainda será informada.#A resposta usa apenas a evidência disponível e explicita a lacuna.
+~Cria um endereço de retirada não informado.#Revise o estudo de caso e o critério da aula.
+}
+
+::IEP-FC-06 Aula 04::Qual instrução favorece a conferência? {
+~Responda com convicção mesmo sem a fonte.#Revise o estudo de caso e o critério da aula.
+~Acrescente detalhes plausíveis para parecer completo.#Revise o estudo de caso e o critério da aula.
+=Cite o trecho usado e marque o que a fonte não informa.#Rastreabilidade facilita detectar invenções e lacunas.
+}
+
+::IEP-FC-06 Aula 05::Que insumo deve ser usado no exercício? {
+=Casos sintéticos sem relação com estudantes identificáveis.#Remover nomes pode deixar identificadores indiretos; dados sintéticos evitam essa exposição no treino.
+~Laudos com nomes removidos e turma e datas mantidas.#Revise o estudo de caso e o critério da aula.
+~Capturas de tela de prontuários com iniciais visíveis.#Revise o estudo de caso e o critério da aula.
+}
+
+::IEP-FC-06 Aula 06::Como identificar possível viés em um teste? {
+~Ler somente o caso que funciona melhor.#Revise o estudo de caso e o critério da aula.
+=Comparar respostas a casos equivalentes variando um atributo irrelevante.#Comparar casos controlados permite localizar tratamento desigual.
+~Medir apenas a rapidez da geração.#Revise o estudo de caso e o critério da aula.
+}
+
+::IEP-FC-06 Aula 07::Qual indicador mede ganho real? {
+~Tempo até aparecer o primeiro texto, ignorando correção.#Revise o estudo de caso e o critério da aula.
+~Número de palavras geradas por minuto.#Revise o estudo de caso e o critério da aula.
+=Tempo da tarefa com revisão e proporção de rascunhos factual e operacionalmente corretos.#A medida considera o processo completo e a qualidade.
+}
+
+::IEP-FC-06 Aula 08::Qual condição justifica interromper o piloto? {
+=Aparecimento de dados indevidos ou erro crítico que contorne o fluxo de revisão.#A condição de parada protege o serviço contra danos previsíveis.
+~Receber uma sugestão de estilo da equipe.#Revise o estudo de caso e o critério da aula.
+~Obter respostas com menos palavras.#Revise o estudo de caso e o critério da aula.
+}

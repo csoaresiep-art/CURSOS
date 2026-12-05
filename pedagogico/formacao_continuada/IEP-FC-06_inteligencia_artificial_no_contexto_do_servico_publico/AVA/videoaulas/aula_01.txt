@@ -1,0 +1,8 @@
+Analisar o caso
+A direção quer organizar perguntas recebidas sem expor os contatos das famílias.
+
+Fundamentos e usos de IA
+Classificação atribui categorias; previsão estima uma variável; geração produz conteúdos a partir de padrões. Um modelo pode gerar informação plausível e falsa. Comece pela tarefa e avalie se uma regra simples resolve com menor custo e risco.
+
+Pare e registre
+Descreva o obstáculo de “Fundamentos e usos de IA” no caso, a evidência que sustenta sua análise e uma pergunta a investigar.

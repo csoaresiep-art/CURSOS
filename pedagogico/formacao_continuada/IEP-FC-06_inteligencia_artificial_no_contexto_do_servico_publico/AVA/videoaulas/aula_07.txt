@@ -1,0 +1,11 @@
+Analisar o caso
+O município quer testar rascunhos de mensagens internas sobre manutenção.
+
+Piloto e avaliação de qualidade
+Um piloto precisa de escopo limitado, revisão sistemática, mecanismo para sinalizar erros e critério de encerramento. Meça qualidade factual e tempo total incluindo revisão, e defina o responsável por aprovar. Evite delegar decisões sobre direitos a
+
+Piloto e avaliação de qualidade
+um rascunho de IA.
+
+Pare e registre
+Descreva o obstáculo de “Piloto e avaliação de qualidade” no caso, a evidência que sustenta sua análise e uma pergunta a investigar.

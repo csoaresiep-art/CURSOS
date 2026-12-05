@@ -1,0 +1,11 @@
+Analisar o caso
+Uma equipe pensa em usar uma ferramenta externa para resumir relatórios sobre estudantes.
+
+Dados pessoais, vieses e supervisão
+A finalidade, necessidade, segurança e responsabilização orientam o tratamento de dados. Nomes, identificadores e relatos que permitam reidentificação precisam de proteção. Dados sobre saúde e origem racial têm regime de dados sensíveis. Em
+
+Dados pessoais, vieses e supervisão
+exercícios, use dados sintéticos sem correspondência com pessoas reais.
+
+Pare e registre
+Descreva o obstáculo de “Dados pessoais, vieses e supervisão” no caso, a evidência que sustenta sua análise e uma pergunta a investigar.

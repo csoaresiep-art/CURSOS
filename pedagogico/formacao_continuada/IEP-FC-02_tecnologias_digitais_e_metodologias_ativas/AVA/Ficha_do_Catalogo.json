@@ -1,0 +1,20 @@
+{
+  "codigo": "IEP-FC-02",
+  "curso": "Tecnologias Digitais e Metodologias Ativas",
+  "area": "Educação digital e didática",
+  "modalidade": "EaD assíncrona",
+  "carga_horaria": 30,
+  "duracao_sugerida_semanas": 4,
+  "publico": "Docentes, coordenação e equipes pedagógicas do Ensino Fundamental da rede municipal paulista.",
+  "pre_requisitos": "Ensino médio completo para equipes de apoio. Para docentes e coordenação, atuação ou formação na área educacional. Navegação básica em AVA e leitura de textos em português.",
+  "ementa": [
+    "Objetivo antes da ferramenta",
+    "Rotação e sala de aula invertida",
+    "Projetos, autoria e cidadania digital",
+    "Feedback digital e acessibilidade"
+  ],
+  "objetivo": "Selecionar tecnologias por finalidade pedagógica e criar sequências que ampliem participação, autoria e feedback.",
+  "certificacao": "IEP",
+  "avaliacao": "70/100; 8 quizzes, 4 oficinas e projeto final",
+  "horarios_obrigatorios": []
+}

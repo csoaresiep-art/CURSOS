@@ -1,0 +1,11 @@
+Analisar o caso
+Uma equipe quer revisar exemplos produzidos por IA e monitorar acesso a um projeto de monitoria.
+
+Indicadores, IA e plano de equidade
+Para analisar equidade, defina universo, numerador, denominador e limitações. Use dados agregados e evite células que permitam identificar pessoas. Em saídas de IA, observe quem aparece em posições de autoridade, quais grupos são estereotipados e se
+
+Indicadores, IA e plano de equidade
+as fontes existem.
+
+Pare e registre
+Descreva o obstáculo de “Indicadores, IA e plano de equidade” no caso, a evidência que sustenta sua análise e uma pergunta a investigar.

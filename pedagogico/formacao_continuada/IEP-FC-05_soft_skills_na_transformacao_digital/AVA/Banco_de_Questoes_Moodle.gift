@@ -1,0 +1,47 @@
+::IEP-FC-05 Aula 01::Qual pergunta ajuda a descobrir o problema? {
+~Por que você é contra a tecnologia?#Revise o estudo de caso e o critério da aula.
+=Em que etapa do atendimento o novo formulário pode aumentar seu trabalho?#A pergunta aberta identifica processos, condições e necessidades.
+~Você concorda que o papel deve acabar?#Revise o estudo de caso e o critério da aula.
+}
+
+::IEP-FC-05 Aula 02::Qual mensagem apoia a adoção? {
+~Enviar somente um link sem explicação.#Revise o estudo de caso e o critério da aula.
+~Listar siglas da ferramenta sem orientar a tarefa.#Revise o estudo de caso e o critério da aula.
+=Informar o que muda, quando, qual ação a pessoa fará e onde pedir ajuda.#Uma mensagem acionável diminui dúvidas previsíveis.
+}
+
+::IEP-FC-05 Aula 03::Como resolver divergência de versões? {
+=Definir um documento de referência com histórico, papéis e permissões.#O histórico e a responsabilidade ajudam a resolver a divergência.
+~Pedir uma cópia pessoal a cada participante.#Revise o estudo de caso e o critério da aula.
+~Agrupar arquivos de origem desconhecida sem conferência.#Revise o estudo de caso e o critério da aula.
+}
+
+::IEP-FC-05 Aula 04::Que informação precisa ficar registrada após uma decisão? {
+~Somente quem discordou da mudança.#Revise o estudo de caso e o critério da aula.
+=O que mudou, por quem, em que data e com qual validação.#O registro dá continuidade ao processo e permite auditoria interna.
+~A lista de mensagens sem uma síntese.#Revise o estudo de caso e o critério da aula.
+}
+
+::IEP-FC-05 Aula 05::Qual feedback ajuda a resolver a falha? {
+~Atribuir a falha à falta de esforço do usuário.#Revise o estudo de caso e o critério da aula.
+~Contar apenas os acessos bem-sucedidos.#Revise o estudo de caso e o critério da aula.
+=Descrever etapa, impacto e condição em que a falha ocorre.#A descrição observável orienta a correção e um novo teste.
+}
+
+::IEP-FC-05 Aula 06::Como definir se a mudança ficou acessível? {
+=Testar o fluxo corrigido com critérios funcionalmente verificáveis.#O teste demonstra se a pessoa consegue usar o serviço.
+~Aceitar uma promessa de melhoria sem teste.#Revise o estudo de caso e o critério da aula.
+~Avaliar a interface pela aparência.#Revise o estudo de caso e o critério da aula.
+}
+
+::IEP-FC-05 Aula 07::Que indicador é mais útil para o piloto? {
+~Quantidade de texto produzido pela IA.#Revise o estudo de caso e o critério da aula.
+=Percentual de solicitações concluídas com autonomia e taxa de respostas incorretas.#Os indicadores observam resultado e qualidade do serviço.
+~Número de reuniões sobre a ferramenta.#Revise o estudo de caso e o critério da aula.
+}
+
+::IEP-FC-05 Aula 08::Como aprovar a FAQ antes da publicação? {
+~Publicar o primeiro rascunho automaticamente.#Revise o estudo de caso e o critério da aula.
+~Fornecer à ferramenta dados pessoais das famílias.#Revise o estudo de caso e o critério da aula.
+=Comparar cada orientação com fonte oficial e identificar o revisor.#Validação humana e dados mínimos reduzem riscos de erro e exposição.
+}

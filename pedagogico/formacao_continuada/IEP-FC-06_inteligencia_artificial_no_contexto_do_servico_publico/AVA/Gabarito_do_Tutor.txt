@@ -1,0 +1,8 @@
+Aula 01 — C. A saída esperada é uma categoria previamente definida.
+Aula 02 — A. A abstenção explícita evita encaminhamentos indevidos silenciosos.
+Aula 03 — B. A resposta usa apenas a evidência disponível e explicita a lacuna.
+Aula 04 — C. Rastreabilidade facilita detectar invenções e lacunas.
+Aula 05 — A. Remover nomes pode deixar identificadores indiretos; dados sintéticos evitam essa exposição no treino.
+Aula 06 — B. Comparar casos controlados permite localizar tratamento desigual.
+Aula 07 — C. A medida considera o processo completo e a qualidade.
+Aula 08 — A. A condição de parada protege o serviço contra danos previsíveis.

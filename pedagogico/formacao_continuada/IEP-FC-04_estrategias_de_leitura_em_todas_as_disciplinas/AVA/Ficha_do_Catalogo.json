@@ -1,0 +1,20 @@
+{
+  "codigo": "IEP-FC-04",
+  "curso": "Estratégias de Leitura em Todas as Disciplinas",
+  "area": "Letramento e didática interdisciplinar",
+  "modalidade": "EaD assíncrona",
+  "carga_horaria": 30,
+  "duracao_sugerida_semanas": 4,
+  "publico": "Docentes, coordenação e equipes pedagógicas do Ensino Fundamental da rede municipal paulista.",
+  "pre_requisitos": "Ensino médio completo para equipes de apoio. Para docentes e coordenação, atuação ou formação na área educacional. Navegação básica em AVA e leitura de textos em português.",
+  "ementa": [
+    "Propósito, conhecimentos prévios e vocabulário",
+    "Inferência e monitoramento",
+    "Leitura disciplinar e multimodal",
+    "Síntese e avaliação da compreensão"
+  ],
+  "objetivo": "Ensinar estratégias explícitas de leitura e compreensão de textos, problemas, mapas, tabelas e fontes no Ensino Fundamental.",
+  "certificacao": "IEP",
+  "avaliacao": "70/100; 8 quizzes, 4 oficinas e projeto final",
+  "horarios_obrigatorios": []
+}

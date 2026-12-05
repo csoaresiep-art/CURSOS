@@ -1,0 +1,25 @@
+Estratégias de Leitura em Todas as Disciplinas
+IEP-FC-04 | 30 horas | EaD exclusivamente assíncrona
+
+CURSISTAS
+Disponibilize 01_Apostila_do_Cursista.pdf. Para navegação em navegador,
+publique AVA/index.html com a pasta videoaulas e o arquivo marca_iep.png
+na mesma estrutura. As videoaulas usam texto em tela, sem locução, e têm
+transcrição separada. Podem ser assistidas com pausa para os registros.
+
+TUTORIA
+Mantenha o Plano do Curso e o Gabarito do Tutor em área de acesso restrito.
+Crie quatro tópicos semanais, quatro tarefas de oficina e a tarefa final.
+Crie Fórum Dúvidas e a rota Suporte. Ative meios de entrega acessíveis.
+No Moodle, importe Banco_de_Questoes_Moodle.gift no banco de perguntas;
+organize as oito questões em oito quizzes individuais com até duas
+tentativas e cinco pontos cada. Registre oficinas e projeto como tarefas
+do AVA, conforme o plano. Em outra plataforma, cadastre as questões e
+notas manualmente. A ficha JSON serve como referência de cadastro.
+Use os PDF para distribuição e os DOCX para editar. O arquivo index.html
+não grava conclusão ou nota. O registro é feito na plataforma hospedeira.
+
+VALIDAÇÃO DA OFERTA
+Substitua a marca na pasta AVA e nos modelos editáveis caso o IEP utilize
+um arquivo oficial de maior resolução. Confirme requisitos específicos da
+rede, regras de certificação e calendário antes da publicação.

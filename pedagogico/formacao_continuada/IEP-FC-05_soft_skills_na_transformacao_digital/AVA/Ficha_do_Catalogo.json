@@ -1,0 +1,20 @@
+{
+  "codigo": "IEP-FC-05",
+  "curso": "Soft Skills na Transformação Digital",
+  "area": "Desenvolvimento de equipes e inovação pública",
+  "modalidade": "EaD assíncrona",
+  "carga_horaria": 25,
+  "duracao_sugerida_semanas": 4,
+  "publico": "Docentes, coordenação e equipes pedagógicas do Ensino Fundamental da rede municipal paulista. Inclui equipes de apoio, secretaria escolar e gestão das redes públicas.",
+  "pre_requisitos": "Ensino médio completo para equipes de apoio. Para docentes e coordenação, atuação ou formação na área educacional. Navegação básica em AVA e leitura de textos em português.",
+  "ementa": [
+    "Escuta e comunicação clara",
+    "Colaboração e papéis digitais",
+    "Adaptação, feedback e conflito",
+    "Plano de adoção e uso responsável de IA"
+  ],
+  "objetivo": "Aplicar comunicação, colaboração e aprendizagem contínua na adoção de processos digitais na escola pública.",
+  "certificacao": "IEP",
+  "avaliacao": "70/100; 8 quizzes, 4 oficinas e projeto final",
+  "horarios_obrigatorios": []
+}

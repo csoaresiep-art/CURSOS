@@ -1,0 +1,11 @@
+Analisar o caso
+Após uma semana, o sistema de reservas falha para quem usa leitor de tela.
+
+Adaptação, feedback e conflito
+Aprendizagem adaptativa depende de teste curto, critérios de observação e abertura a informações desfavoráveis. Em conflitos, descreva fato e efeito, procure entender as condições e combine proposta verificável. Acessibilidade deve entrar no teste de
+
+Adaptação, feedback e conflito
+aceitação.
+
+Pare e registre
+Descreva o obstáculo de “Adaptação, feedback e conflito” no caso, a evidência que sustenta sua análise e uma pergunta a investigar.
